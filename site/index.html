@@ -1,1 +1,240 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ABM AI | Account Progression</title><style>:root{--bg:#f5f7fa;--ink:#101828;--muted:#667085;--line:#e3e8ef;--blue:#176fe5;--nav:#0d1422;--purple:#7657f6;--green:#12a66a;--orange:#f79009;--teal:#13a8a8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 28px}.nav{height:88px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:18px}.brain{--c:var(--blue);width:29px;height:29px;border:2px solid var(--c);border-radius:50%;display:inline-grid;place-items:center;position:relative;box-shadow:0 0 16px color-mix(in srgb,var(--c) 30%,transparent)}.brain:before{content:"";width:7px;height:7px;border:2px solid var(--c);border-radius:50%;box-shadow:-8px 6px 0 -2px var(--bg),-8px 6px 0 0 var(--c),8px 6px 0 -2px var(--bg),8px 6px 0 0 var(--c)}.brain:after{content:"";position:absolute;width:2px;height:19px;background:var(--c)}.brain.purple{--c:var(--purple)}.brain.green{--c:var(--green)}.brain.orange{--c:var(--orange)}.brain.teal{--c:var(--teal)}.pulse{animation:pulse 1.8s infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px color-mix(in srgb,var(--c) 9%,transparent),0 0 24px color-mix(in srgb,var(--c) 35%,transparent)}}.links{display:flex;gap:34px;font-size:16px;font-weight:650;color:#344054}.links a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:9px;font-weight:750;font-size:14px;border:1px solid #d6dce5;background:#fff}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.hero{text-align:center;padding:58px 0 34px}.tag{font-size:11px;font-weight:850;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}.hero h1{font-size:64px;line-height:1.03;letter-spacing:-3px;max-width:900px;margin:16px auto}.hero p{font-size:19px;line-height:1.55;color:var(--muted);max-width:750px;margin:0 auto}.actions{display:flex;justify-content:center;gap:10px;margin-top:25px}.statement{margin:28px auto 42px;max-width:970px;background:var(--nav);color:#fff;border-radius:24px;padding:48px;text-align:center;position:relative;overflow:hidden}.statement:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-200px;top:-250px;background:radial-gradient(circle,#176fe542,transparent 67%)}.statement h2{font-size:39px;letter-spacing:-1.5px;margin:14px auto;max-width:760px}.statement p{color:#b9c5d6;max-width:690px;margin:auto;line-height:1.6}.section{padding:48px 0}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.12em;color:var(--blue)}.section h2{font-size:39px;letter-spacing:-1.4px;margin:10px 0 14px}.lead{color:var(--muted);font-size:17px;line-height:1.6;max-width:690px}.loop{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:28px}.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 12px;min-height:112px}.step b{display:block;font-size:12px;margin:10px 0 5px}.step span{font-size:10px;color:var(--muted);line-height:1.4}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.product{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 20px 55px #1018280b}.accounttop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.accounttop small{color:var(--muted)}.goal{background:#f8fafc;border-radius:12px;padding:16px;margin-top:15px}.goal label{font-size:9px;color:var(--muted);font-weight:800}.goal b{display:block;margin-top:5px}.constraint{margin-top:12px;padding:16px;border-left:3px solid var(--orange);background:#fff9ef;border-radius:0 10px 10px 0}.constraint small{color:#9a6700}.work{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.work div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:11px}.work b{display:block;margin-top:6px}.memory{background:#edf4ff;border-radius:22px;padding:44px}.memorygrid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.learn{display:grid;gap:9px}.learn div{background:#fff;border:1px solid #dbe6f5;border-radius:11px;padding:14px;font-size:12px}.learn span{color:var(--muted);font-size:10px;display:block;margin-top:4px}.agents{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:25px}.agent{background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px}.agent h3{font-size:15px;margin:14px 0 7px}.agent p{font-size:12px;color:var(--muted);line-height:1.5}.agent a{font-size:11px;color:var(--blue);font-weight:750}.integrations{text-align:center}.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:22px}.logo{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 20px;font-weight:750;color:#475467;font-size:13px}.final{margin:44px auto;background:linear-gradient(135deg,#0d1422,#122944);border-radius:23px;color:#fff;text-align:center;padding:50px 30px}.final h2{font-size:40px;letter-spacing:-1.4px;margin:10px}.final p{color:#bdc8d8}.footer{display:flex;justify-content:space-between;padding:22px 0 35px;color:#667085;font-size:11px}.btn.big{height:54px;padding:0 26px;font-size:16px}.micro{margin-top:14px;font-size:13px;color:var(--muted)}.micro b{color:var(--green)}.start{margin:0 auto 10px;max-width:970px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px;text-align:center}.start h2{font-size:32px;letter-spacing:-1.2px;margin:10px 0 22px}.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left;margin-bottom:24px}.steps3 div{background:#f8fafc;border:1px solid var(--line);border-radius:13px;padding:18px}.steps3 i{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:13px}.steps3 b{display:block;margin:10px 0 5px}.steps3 span{font-size:13px;color:var(--muted);line-height:1.45}.ctarow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px}.ctarow span{font-size:13px;color:var(--muted)}.sticky{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);transition:transform .3s;z-index:50;display:flex;align-items:center;gap:14px;background:var(--nav);color:#fff;padding:10px 10px 10px 20px;border-radius:14px;box-shadow:0 14px 40px #10182840;font-size:14px;font-weight:650;white-space:nowrap}.sticky.show{transform:translate(-50%,0)}.sticky .btn{height:40px}.final .micro{color:#bdc8d8}.footer a{color:var(--blue);font-weight:700}@media(max-width:850px){.steps3{grid-template-columns:1fr}.start{padding:28px 20px}.links{display:none}.hero{padding-top:45px}.hero h1{font-size:45px;letter-spacing:-2px}.loop{grid-template-columns:repeat(2,1fr)}.twocol,.memorygrid{grid-template-columns:1fr}.agents{grid-template-columns:repeat(2,1fr)}.statement{padding:38px 25px}.statement h2,.section h2{font-size:32px}.memory{padding:30px}}@media(max-width:550px){.wrap{padding:0 16px}.nav{height:76px}.hero h1{font-size:39px}.hero p{font-size:16px}.actions{flex-direction:column}.actions .btn{width:100%}.loop,.agents,.work{grid-template-columns:1fr}.section{padding:38px 0}.statement{margin:20px auto 30px}.nav>.btn{padding:0 11px}.footer{display:block;line-height:2}.sticky{left:12px;right:12px;transform:translateY(140%);justify-content:space-between}.sticky.show{transform:none}.sticky span{white-space:normal;font-size:13px}}</style></head><body><div class="wrap"><nav class="nav"><a class="brand" href="#"><span class="brain pulse"></span> ABM AI</a><div class="links"><a href="#product">Product</a><a href="#how">How it works</a><a href="#team">AI Team</a><a href="#memory">Memory</a><a href="#integrations">Integrations</a></div><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Start free →</a></nav><main><section class="hero"><div class="tag">Free AI ABM platform · Agentic account progression</div><h1>Turn your must-win accounts into customers.</h1><p>Upload your target accounts and get company research, the buying committee, personalized outreach for every persona and the next best action. Free, in minutes.</p><div class="actions"><a class="btn primary big" href="https://app.benjimargolese.com" data-platform>Upload your accounts. It’s free →</a><a class="btn big" href="#how">See how it works</a></div><div class="micro"><b>✓</b> 100% free &nbsp; <b>✓</b> No credit card &nbsp; <b>✓</b> Your accounts stay private to you</div></section><section class="statement"><span class="brain purple pulse"></span><h2>It doesn’t just learn your accounts.<br>It learns how your company wins them.</h2><p>Every outcome becomes memory. Every learning improves the next decision. Every playbook evolves as the platform discovers what actually creates progression.</p></section><section class="start" id="start"><div class="eyebrow">START IN 3 STEPS</div><h2>From account list to first outreach in minutes.</h2><div class="steps3"><div><i>1</i><b>Upload your accounts</b><span>Drop in a list of the companies you want to win. A CSV or a few names is enough.</span></div><div><i>2</i><b>AI researches each one</b><span>Company context, the buying committee and what each person cares about.</span></div><div><i>3</i><b>Act on the next best move</b><span>Personalized messages for each persona, plus what to do next and why.</span></div></div><a class="btn primary big" href="https://app.benjimargolese.com" data-platform>Start free with your accounts →</a></section><section class="section" id="how"><div class="eyebrow">THE ACCOUNT PROGRESSION ENGINE</div><h2>A playbook that never stops learning.</h2><p class="lead">The platform continuously identifies what is preventing an account from progressing, decides what could change it, puts specialized agents to work and learns from the outcome.</p><div class="loop"><div class="step"><span class="brain" style="width:23px;height:23px"></span><b>Objective</b><span>Define what winning this account means.</span></div><div class="step"><span class="brain orange" style="width:23px;height:23px"></span><b>Constraint</b><span>Find what is blocking progression now.</span></div><div class="step"><span class="brain purple" style="width:23px;height:23px"></span><b>Hypothesis</b><span>Determine what is most likely to change it.</span></div><div class="step"><span class="brain green" style="width:23px;height:23px"></span><b>Action</b><span>Agents create and execute the work.</span></div><div class="step"><span class="brain teal" style="width:23px;height:23px"></span><b>Outcome</b><span>Measure what actually happened.</span></div><div class="step"><span class="brain purple" style="width:23px;height:23px"></span><b>Learning</b><span>Store what worked and what didn’t.</span></div><div class="step"><span class="brain pulse" style="width:23px;height:23px"></span><b>Next move</b><span>Instantly adapt the strategy and continue.</span></div></div><div class="ctarow"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Run it on your accounts →</a><span>Free. Your first account takes a few minutes.</span></div></section><section class="section twocol" id="product"><div><div class="eyebrow">ONE AI MANAGER FOR EVERY ACCOUNT</div><h2>Give every strategic account continuous attention.</h2><p class="lead">Each account gets a persistent AI manager with one job: move it toward the commercial objective. It watches for change, identifies the next constraint and coordinates the work needed to overcome it.</p><p class="lead"><b style="color:var(--ink)">Marketing sets the objective. The AI team works the accounts.</b></p><div class="ctarow"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Give your accounts an AI manager →</a></div></div><div class="product"><div class="accounttop"><div><b>Applied Materials</b><br><small>Account Manager Agent · Working</small></div><span class="brain purple pulse"></span></div><div class="goal"><label>ACCOUNT OBJECTIVE</label><b>Create $1M+ qualified opportunity</b></div><div class="constraint"><small>CURRENT CONSTRAINT</small><br><b>Economic buyer engagement</b></div><div class="work"><div><span class="brain" style="width:21px;height:21px"></span><b>Research</b>Refreshing buying group</div><div><span class="brain green" style="width:21px;height:21px"></span><b>Content</b>Creating executive brief</div><div><span class="brain orange" style="width:21px;height:21px"></span><b>Outreach</b>Waiting for approval</div></div></div></section><section class="section" id="memory"><div class="memory"><div class="memorygrid"><div><div class="eyebrow">INSTITUTIONAL ABM MEMORY</div><h2>Yesterday makes today smarter.</h2><p class="lead">The platform remembers meetings, signals, people, messages, actions, approvals, failures and wins. When new information arrives, it reassesses the account and changes the playbook when needed.</p><div class="ctarow"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Start building your account memory →</a></div></div><div class="learn"><div><b>Sarah engaged with operational proof</b><span>Future strategy weighted toward evidence over thought leadership.</span></div><div><b>Executive dinner produced buying group expansion</b><span>Pattern strengthened across similar manufacturing accounts.</span></div><div><b>Paid media failed to move late-stage accounts</b><span>Future investment redirected toward executive access.</span></div><div><b>New product module launched</b><span>Account relevance automatically reassessed against new capabilities.</span></div></div></div></div></section><section class="section" id="team"><div class="eyebrow">SPECIALIZED AGENTIC WORK</div><h2>One brain. Specialists that do the work.</h2><p class="lead">The Account Manager Agent calls the right specialists based on what the account needs. No fixed campaign sequence. No unnecessary channel just because it exists.</p><div class="agents"><div class="agent"><span class="brain pulse"></span><h3>Research Agent</h3><p>Continuously refreshes account intelligence, buying groups, signals, intent, relationships and information gaps.</p><a href="https://app.benjimargolese.com" data-platform>Research & enrichment →</a></div><div class="agent"><span class="brain purple pulse"></span><h3>Strategy Agent</h3><p>Identifies constraints, forms hypotheses, selects plays and decides what should happen next.</p><a href="https://app.benjimargolese.com" data-platform>Strategy & orchestration →</a></div><div class="agent"><span class="brain green pulse"></span><h3>Content Agent</h3><p>Creates the personalized material each person needs, from executive briefs and sequences to webinars, pages and Sales assets.</p><a href="https://app.benjimargolese.com" data-platform>Personalized content →</a></div><div class="agent"><span class="brain orange pulse"></span><h3>Outreach Agent</h3><p>Builds individualized outreach, executive engagement, meeting invitations and Sales follow-up for approval.</p><a href="https://app.benjimargolese.com" data-platform>Engagement →</a></div><div class="agent"><span class="brain teal pulse"></span><h3>Creative Agent</h3><p>Turns strategy into ads, visuals, video concepts, event creative, presentations and personalized experiences.</p><a href="https://app.benjimargolese.com" data-platform>Creative production →</a></div><div class="agent"><span class="brain purple pulse"></span><h3>Conversation Agent</h3><p>Engages website visitors, learns from conversations, qualifies interest and feeds new intelligence back into memory.</p><a href="https://app.benjimargolese.com" data-platform>Conversation intelligence →</a></div><div class="agent"><span class="brain teal pulse"></span><h3>Reporting Agent</h3><p>Turns activity into account progression, executive highlights and stakeholder-specific reporting.</p><a href="https://app.benjimargolese.com" data-platform>Reporting →</a></div><div class="agent"><span class="brain pulse"></span><h3>Measurement Agent</h3><p>Measures outcomes, tests hypotheses and tells the system what worked, what failed and what to change.</p><a href="https://app.benjimargolese.com" data-platform>Learning loop →</a></div></div><div class="ctarow"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Put the AI team to work, free →</a><span>Upload accounts and the agents start researching.</span></div></section><section class="section"><div class="twocol"><div><div class="eyebrow">HUMAN IN THE LOOP</div><h2>Autonomous where it should be. Human where it matters.</h2><p class="lead">Agents can research, analyze, create and prepare work continuously. Approval rules determine when people review, modify, reject or approve an external action.</p><div class="ctarow"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Try it on your accounts →</a><span>Nothing is sent without your approval.</span></div></div><div class="product"><b>3 decisions need you</b><div class="goal"><small>OUTREACH AGENT</small><b>Send personalized executive email</b><span style="font-size:11px;color:var(--muted)">Applied Materials · Sarah Chen</span></div><div class="goal"><small>STRATEGY AGENT</small><b>Pause paid media and prioritize executive access</b><span style="font-size:11px;color:var(--muted)">Honeywell</span></div><div class="goal"><small>CREATIVE AGENT</small><b>Launch personalized event experience</b><span style="font-size:11px;color:var(--muted)">Siemens</span></div></div></div></section><section class="section integrations" id="integrations"><div class="eyebrow">CONNECT YOUR GTM STACK</div><h2>Your systems become its eyes and hands.</h2><p class="lead" style="margin:auto">The platform brings CRM, marketing automation, enrichment, engagement and collaboration data into one account memory, then coordinates action back through the tools your teams already use. Today, start with a simple account upload.</p><div class="logos"><div class="logo">Salesforce</div><div class="logo">HubSpot</div><div class="logo">Marketo</div><div class="logo">Clay</div><div class="logo">LinkedIn</div><div class="logo">Outreach</div><div class="logo">Slack</div></div><div class="actions"><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Upload your accounts →</a></div></section><section class="final"><span class="brain pulse"></span><h2>Your accounts. Free AI ABM. Start now.</h2><p>Upload your target accounts and see the research, buying committee, outreach and next best action for each one.</p><div class="actions"><a class="btn primary big" href="https://app.benjimargolese.com" data-platform>Start free: upload your accounts →</a><a class="btn big" href="#start">How to start</a></div><div class="micro">Free to use · No credit card · Each user’s accounts are private</div></section></main><footer class="footer"><div>ABM AI · Free working prototype · <a href="https://app.benjimargolese.com" data-platform>Open the platform →</a></div><div>Agentic Account Progression</div></footer></div><div class="sticky" id="sticky"><span>ABM AI is free. Start with your accounts.</span><a class="btn primary" href="https://app.benjimargolese.com" data-platform>Start free →</a></div><script>/* Single place to change the platform link */const PLATFORM_URL="https://app.benjimargolese.com";document.querySelectorAll("a[data-platform]").forEach(a=>a.href=PLATFORM_URL);const st=document.getElementById("sticky"),hero=document.querySelector(".hero"),fin=document.querySelector(".final");addEventListener("scroll",()=>{const h=hero.getBoundingClientRect().bottom<0,f=fin.getBoundingClientRect().top<innerHeight;st.classList.toggle("show",h&&!f)},{passive:true});</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABM AI | Free AI ABM for every target account</title>
+<meta name="description" content="Free AI ABM platform. Add your target accounts and get company research, the buying committee, a personalized outreach kit per person and next best actions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb;--panel:#fff;--ink:#0b1020;--ink2:#2b3245;--muted:#6b7385;--faint:#9aa1b2;--line:#e7e9f0;--line2:#f0f1f6;
+  --accent:#5b4ef5;--accentSoft:#efedff;--accentInk:#3f33c9;
+  --grad:linear-gradient(135deg,#6d5efc 0%,#3b82f6 100%);
+  --green:#0e9f6e;--greenSoft:#e7f8f0;--amberSoft:#fff6e5;--red:#d92d20;--redSoft:#fff0ee;--blueSoft:#eaf2ff;
+  --r:16px;--shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.04);--shadowLg:0 12px 40px -12px rgba(30,27,75,.18);
+  --pad:clamp(18px,4vw,64px);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01"}
+a{color:inherit;text-decoration:none}
+svg.ico{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.wrap{padding:0 var(--pad);max-width:1600px;margin:0 auto}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(246,247,251,.82);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-color:var(--line)}
+.topin{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.2px}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;box-shadow:0 6px 16px -6px #5b4ef5aa}
+.free{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--greenSoft);padding:3px 7px;border-radius:20px}
+.links{display:flex;gap:4px}
+.links a{padding:8px 12px;border-radius:10px;color:var(--ink2);font-weight:550;font-size:14.5px}.links a:hover{background:var(--line2)}
+.topcta{display:flex;gap:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:10px;padding:0 16px;font-weight:600;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink2);transition:.15s;white-space:nowrap}
+.btn:hover{border-color:#cfd3de;background:#fafbfd}
+.btn.ai{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 20px -8px #5b4ef5}.btn.ai:hover{filter:brightness(1.06)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#262c40}
+.btn.big{height:52px;font-size:16px;padding:0 24px;border-radius:12px}
+
+/* hero */
+.hero{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,72px);align-items:center;background:radial-gradient(1200px 600px at 85% -10%,#e5e1ff 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#dceaff 0%,transparent 55%),#fff;border-radius:28px;padding:clamp(28px,5vw,80px);border:1px solid var(--line)}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accentInk);background:var(--accentSoft);padding:6px 12px;border-radius:20px;margin-bottom:22px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #0e9f6e22}
+h1{font-size:clamp(38px,4.6vw,68px);letter-spacing:-2.2px;line-height:1.03;margin:0;font-weight:800}
+h1 em,h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(16px,1.3vw,19px);color:var(--ink2);margin:22px 0 28px;max-width:640px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.checks{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13.5px;color:var(--muted)}
+.checks span{display:flex;align-items:center;gap:6px}.checks svg{color:var(--green);width:15px;height:15px}
+
+/* product mock */
+.mock{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadowLg);overflow:hidden}
+.mockbar{height:4px;background:var(--grad)}
+.mockhead{display:flex;align-items:center;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line2)}
+.avatar{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;color:#fff;flex:0 0 auto;background:var(--grad)}
+.avatar.c2{background:linear-gradient(135deg,#f97316,#ec4899)}.avatar.c3{background:linear-gradient(135deg,#10b981,#0ea5e9)}.avatar.c4{background:linear-gradient(135deg,#8b5cf6,#d946ef)}
+.avatar.sm{width:32px;height:32px;border-radius:9px;font-size:12px}
+.mockhead b{font-size:18px;letter-spacing:-.3px}.mockhead small{display:block;color:var(--muted);font-size:12.5px}
+.ring{margin-left:auto;flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:conic-gradient(#5b4ef5 0 82%,#e7e9f0 82% 100%);display:grid;place-items:center}
+.ring span{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.tabs{display:flex;gap:4px;padding:10px 14px;border-bottom:1px solid var(--line2);overflow:hidden}
+.tabs span{font-size:12px;font-weight:600;color:var(--muted);padding:6px 10px;border-radius:8px;white-space:nowrap}.tabs span.on{background:var(--ink);color:#fff}
+.mockbody{padding:16px 20px;display:grid;gap:10px}
+.person{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px}
+.person b{font-size:13.5px}.person small{display:block;color:var(--muted);font-size:12px}
+.person p{margin:4px 0 0;font-size:12.5px;color:var(--ink2)}
+.role{margin-left:auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.role.ch{background:var(--greenSoft);color:var(--green)}.role.eb{background:var(--accentSoft);color:var(--accentInk)}.role.in{background:var(--blueSoft);color:#1d5fd6}
+.next{display:flex;gap:10px;align-items:center;background:var(--amberSoft);border:1px solid #fde3b0;border-radius:12px;padding:11px 12px;font-size:12.5px;color:#7a3e05}
+.next b{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#fff;font-size:12px}
+
+/* sections */
+section{padding:clamp(56px,7vw,110px) 0 0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h2{font-size:clamp(30px,3.2vw,48px);letter-spacing:-1.4px;line-height:1.08;margin:10px 0 14px;font-weight:800}
+.sub{color:var(--muted);font-size:clamp(15px,1.15vw,18px);max-width:720px;margin:0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:16px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--accentSoft);color:var(--accentInk);font-weight:800;font-size:14px}
+.card h3{font-size:17px;margin:14px 0 6px;letter-spacing:-.2px}.card p{margin:0;color:var(--muted);font-size:14.5px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,56px)}
+.feat+.feat{margin-top:16px}
+.feat ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
+.feat li{display:flex;gap:10px;font-size:15px;color:var(--ink2)}.feat li svg{color:var(--green);margin-top:3px;width:16px;height:16px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:10px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;font-size:13.5px}.kv span{color:var(--muted)}
+.tag{display:inline-block;font-size:12px;background:var(--line2);border-radius:8px;padding:3px 8px;margin:2px 4px 2px 0}
+.callout{border-radius:12px;padding:12px 14px;font-size:13.5px}.callout small{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.callout.pain{background:var(--redSoft);color:#7a271a}.callout.pain small{color:var(--red)}
+.callout.now{background:var(--blueSoft);color:#1e3a8a}.callout.now small{color:#1d5fd6}
+.msg{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px;color:var(--ink2)}
+.msg small{display:block;color:var(--faint);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:12px;font-weight:600;padding:5px 10px;border-radius:20px;background:#fff;border:1px solid var(--line);color:var(--ink2)}.chips span.on{background:var(--accentSoft);border-color:#d9d4ff;color:var(--accentInk)}
+
+/* privacy + cta band */
+.privacy{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;background:var(--greenSoft);border:1px solid #b9ebd2;border-radius:20px;padding:24px 28px}
+.privacy .shield{width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center;color:var(--green)}
+.privacy b{font-size:17px}.privacy p{margin:4px 0 0;color:#05603a;font-size:14.5px}
+.soon .card{background:transparent;box-shadow:none;border-style:dashed}.soon .card h3{margin-top:0}
+.pillsoon{font-size:11px;font-weight:700;color:var(--muted);background:var(--line2);padding:3px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
+.final{margin-top:clamp(56px,7vw,110px);text-align:center;background:radial-gradient(900px 400px at 50% -20%,#6d5efc55 0%,transparent 60%),var(--ink);color:#fff;border-radius:28px;padding:clamp(40px,6vw,96px) 24px}
+.final h2{color:#fff;margin:0 auto 14px;max-width:880px}.final p{color:#b8bfd3;max-width:620px;margin:0 auto 28px;font-size:17px}
+.final .ctas{justify-content:center}.final .btn:not(.ai){background:transparent;color:#fff;border-color:#ffffff33}
+.final .checks{justify-content:center;color:#b8bfd3}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 0 40px;color:var(--muted);font-size:13px}
+footer a{color:var(--accent);font-weight:600}
+
+/* sticky mobile cta */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:#fff;padding:10px 10px 10px 16px;border-radius:14px;box-shadow:var(--shadowLg);font-size:13.5px;font-weight:600;transform:translateY(140%);transition:transform .3s}
+.sticky.show{transform:none}
+
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
+@media(max-width:900px){.hero,.feat{grid-template-columns:1fr}.g3,.g2{grid-template-columns:1fr}.feat .panel{order:2}.privacy{grid-template-columns:1fr}.sticky{display:flex}}
+@media(max-width:560px){.g4{grid-template-columns:1fr}.topcta .btn:not(.ai){display:none}.ctas .btn{width:100%}.hero{border-radius:22px}h1{letter-spacing:-1.4px}.kv{grid-template-columns:90px 1fr}}
+</style>
+</head>
+<body>
+<header class="top" id="top"><div class="wrap topin">
+  <a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-opacity=".55"/></svg></span><span>ABM AI</span><span class="free">Free</span></a>
+  <nav class="links"><a href="#how">How it works</a><a href="#research">Research</a><a href="#committee">Buying committee</a><a href="#outreach">Outreach</a><a href="#next">Next steps</a><a href="#privacy">Privacy</a></nav>
+  <div class="topcta"><a class="btn" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free</a></div>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="badge"><i></i>Free AI ABM platform · No credit card</div>
+      <h1>Your AI ABM team for <em>every target account.</em></h1>
+      <p class="lead">Add your accounts. ABM AI researches each one, maps the buying committee, finds your warm paths in, writes the outreach for every person and tells you exactly what to do today.</p>
+      <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Start free with your accounts →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a></div>
+      <div class="checks">
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Free</span>
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>No sign-up form</span>
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Your accounts stay private</span>
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Every fact has a source</span>
+      </div>
+    </div>
+    <div class="mock" aria-label="Example account in ABM AI (fictional company)">
+      <div class="mockbar"></div>
+      <div class="mockhead"><div class="avatar c2">N</div><div><b>Nestwell</b><small>Example account · Consumer ecommerce · Denver, CO</small></div><div class="ring"><span>82</span></div></div>
+      <div class="tabs"><span>1. Research</span><span class="on">2. Buying committee</span><span>3. Outreach kit</span><span>4. Next steps</span></div>
+      <div class="mockbody">
+        <div class="person"><div class="avatar sm c3">SL</div><div><b>Sam Lee</b><small>Director, Performance Marketing</small><p>Cares about cost per new customer.</p></div><span class="role ch">Champion</span></div>
+        <div class="person"><div class="avatar sm c4">DO</div><div><b>Dana Ortiz</b><small>Chief Marketing Officer</small><p>First 90 days. Needs efficient growth, low risk.</p></div><span class="role eb">Economic buyer</span></div>
+        <div class="person"><div class="avatar sm">GM</div><div><b>GM, Nestwell Health</b><small>Not named yet</small><p>High-value orders make the first use case.</p></div><span class="role in">Influencer</span></div>
+        <div class="next"><b>1</b>Today: ask Maya Chen for an email intro to Sam Lee</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="head"><div><div class="eyebrow">How it works</div><h2>From account list to first outreach <em>in minutes.</em></h2><p class="sub">No setup, no CRM connection, no sales call. Open it, add accounts and the AI gets to work.</p></div><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Start free →</a></div>
+    <div class="grid g3">
+      <div class="card"><span class="num">1</span><h3>Add your accounts</h3><p>Type a few company names or upload a CSV. Add your LinkedIn connections to find warm paths.</p></div>
+      <div class="card"><span class="num">2</span><h3>AI researches each one</h3><p>Company context, recent signals, the buying committee and what each person cares about, with sources.</p></div>
+      <div class="card"><span class="num">3</span><h3>Work your Today list</h3><p>A ready outreach kit for every person and a ranked list of what to do next, across all your accounts.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head"><div><div class="eyebrow">What you get for every account</div><h2>Four outputs. <em>Zero busywork.</em></h2></div></div>
+
+    <div class="feat" id="research">
+      <div><span class="num">1</span><h2>Research</h2><p class="sub">Know the account before you reach out: what they sell, what just changed and why now is the moment.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Company summary, model and key products</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Recent signals: hires, launches, funding, hiring</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Pain hypothesis and why now, with a fit score</li></ul>
+        <a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Research your accounts →</a></div>
+      <div class="panel"><div class="kv"><span>Industry</span><b>Consumer ecommerce</b><span>Size</span><b>About 600 employees</b><span>Products</span><div><span class="tag">Baby registry</span><span class="tag">Store</span><span class="tag">Health</span></div></div>
+        <div class="callout pain"><small>Pain hypothesis</small>Parents ask AI tools what to buy, and the account's search and social ads don't reach them there.</div>
+        <div class="callout now"><small>Why now</small>New CMO in her first planning cycle and a new product line to grow.</div></div>
+    </div>
+
+    <div class="feat" id="committee">
+      <div class="panel"><div class="person" style="background:#fff"><div class="avatar sm c3">SL</div><div><b>Sam Lee</b><small>Cares about cost per new customer</small></div><span class="role ch">Champion</span></div><div class="person" style="background:#fff"><div class="avatar sm c4">DO</div><div><b>Dana Ortiz</b><small>Needs a safe first-year experiment</small></div><span class="role eb">Economic buyer</span></div><div class="msg"><small>Warm path</small>Maya Chen (in your connections) works with Sam Lee's team. Ask her for an intro.</div></div>
+      <div><span class="num">2</span><h2>Buying committee</h2><p class="sub">See who decides, who influences and what each person cares about, plus the warm paths through your own network.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Champion, economic buyer and influencers</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>What each person cares about, in plain words</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Warm intros from your LinkedIn connections</li></ul>
+        <a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Map your buying committees →</a></div>
+    </div>
+
+    <div class="feat" id="outreach">
+      <div><span class="num">3</span><h2>Outreach kit per person</h2><p class="sub">Messages written for the person, not the persona. Copy, tweak and send from your own tools.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>One-line intro and a short pitch</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>LinkedIn invite and email sequence</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Call script and voicemail</li></ul>
+        <a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Write your outreach →</a></div>
+      <div class="panel"><div class="chips"><span>Intro</span><span>Pitch</span><span class="on">LinkedIn</span><span>Emails</span><span>Call script</span><span>Voicemail</span></div>
+        <div class="msg"><small>LinkedIn invite · Dana Ortiz</small>Hi Dana, congrats on the new role. I've been looking at how parents now ask AI tools what to buy for a new baby. Happy to share what we're seeing if useful.</div>
+        <div class="msg"><small>Avoid</small>Don't contact the CEO before the CMO engages. Skip jargon like "programmatic".</div></div>
+    </div>
+
+    <div class="feat" id="next">
+      <div class="panel"><div class="next"><b>1</b>Ask Maya Chen for an email intro to Sam Lee · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">2</b>Comment on Dana Ortiz's new-role post · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">3</b>Book 15 minutes with an insider · this week</div><div class="msg"><small>Strategy</small>Win the champion with a cost-per-customer test, then bring the CMO a safe first-year experiment.</div></div>
+      <div><span class="num">4</span><h2>Strategy and next steps</h2><p class="sub">A plan for the account and a ranked list of what to do, who to contact and why. All your accounts roll up into one Today list.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Account strategy and who to engage in what order</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Plays to run and mistakes to avoid</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>A daily Today list across every account</li></ul>
+        <a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Get your next best actions →</a></div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="privacy">
+      <div class="shield"><svg class="ico" style="width:24px;height:24px" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div><b>Your accounts are private to you.</b><p>Each workspace is separate. Only you, with your private link, can see your accounts, research and messages.</p></div>
+      <a class="btn dark big" href="https://app.benjimargolese.com/" data-platform="/">Start your private workspace →</a>
+    </div>
+  </section>
+
+  <section class="soon">
+    <div class="head"><div><div class="eyebrow">Where it's going</div><h2>From assistant to account manager.</h2><p class="sub">The goal is an AI that keeps working each account, learns what moves it forward and adapts the plan.</p></div></div>
+    <div class="grid g3">
+      <div class="card"><h3>Account memory <span class="pillsoon">Coming next</span></h3><p>Every meeting, reply and outcome is remembered and shapes the next move.</p></div>
+      <div class="card"><h3>Learning loop <span class="pillsoon">Coming next</span></h3><p>Track what worked across accounts and update the playbook automatically.</p></div>
+      <div class="card"><h3>CRM sync <span class="pillsoon">Coming next</span></h3><p>Pull accounts from your CRM and log the work back where your team lives.</p></div>
+    </div>
+  </section>
+
+  <div class="final">
+    <div class="eyebrow" style="color:#b9b2ff">Free to use</div>
+    <h2>Pick your must-win accounts. <em>Start in two minutes.</em></h2>
+    <p>Add your accounts and get the research, buying committee, outreach and next steps for each one. No credit card, no sign-up form.</p>
+    <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Start free with your accounts →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example first</a></div>
+  </div>
+
+  <footer><div>ABM AI · Free working prototype by Benji Margolese</div><div><a href="https://app.benjimargolese.com/" data-platform="/">Open the platform →</a></div></footer>
+</main>
+
+<div class="sticky" id="sticky"><span>ABM AI is free. Start with your accounts.</span><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free →</a></div>
+
+<script>
+/* Single place to change the platform address */
+const PLATFORM_URL = "https://app.benjimargolese.com";
+document.querySelectorAll("a[data-platform]").forEach(a => a.href = PLATFORM_URL + a.dataset.platform);
+const bar = document.getElementById("top"), st = document.getElementById("sticky"), hero = document.querySelector(".hero"), fin = document.querySelector(".final");
+addEventListener("scroll", () => {
+  bar.classList.toggle("scrolled", scrollY > 8);
+  st.classList.toggle("show", hero.getBoundingClientRect().bottom < 0 && fin.getBoundingClientRect().top > innerHeight);
+}, { passive: true });
+</script>
+</body>
+</html>
