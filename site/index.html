@@ -121,6 +121,45 @@ footer a{color:var(--accent);font-weight:600}
 @media(max-width:900px){.hero .mock{display:none}}
 .endcta{display:none}
 @media(max-width:900px){.endcta{display:block;margin:28px 0 8px}.endcta .btn{width:100%;justify-content:center}footer{padding-bottom:96px}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+.doorpath{display:grid;grid-template-columns:1fr 60px 1fr 60px 1fr 60px 1fr;align-items:center;gap:0;margin-top:10px}
+.dnode{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 16px;text-align:center;box-shadow:var(--shadow);opacity:.35;transform:scale(.96);transition:opacity .6s ease,transform .6s ease,box-shadow .6s ease,border-color .6s ease}
+.dnode b{display:block;margin:10px 0 4px;font-size:16px}
+.dnode small{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.dnum{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.dav{width:52px;height:52px;border-radius:50%;display:inline-grid;place-items:center;color:#fff;font-weight:800;font-size:15px;background:var(--grad)}
+.dnode.you .dav{background:var(--ink);font-size:13px}
+.dav.c1{background:linear-gradient(135deg,#f97316,#ef4444)}.dav.c3{background:linear-gradient(135deg,#10b981,#0ea5e9)}.dav.c5{background:linear-gradient(135deg,#8b5cf6,#6366f1)}
+.mys{filter:blur(6px);transition:filter .8s ease}
+.dlink{height:3px;background:var(--accent);border-radius:3px;transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
+.doorpath.in .dnode{opacity:1;transform:none}
+.doorpath.in .dlink{transform:scaleX(1)}
+.doorpath.in .mys{filter:none}
+.doorpath.in .dnode.goal{border-color:var(--accent);box-shadow:0 0 0 4px var(--accentSoft),var(--shadowLg)}
+.doorpath>:nth-child(1){transition-delay:0s}.doorpath>:nth-child(2){transition-delay:.5s}.doorpath>:nth-child(3),.doorpath>:nth-child(3) .mys{transition-delay:.9s}
+.doorpath>:nth-child(4){transition-delay:1.4s}.doorpath>:nth-child(5),.doorpath>:nth-child(5) .mys{transition-delay:1.8s}
+.doorpath>:nth-child(6){transition-delay:2.3s}.doorpath>:nth-child(7),.doorpath>:nth-child(7) .mys{transition-delay:2.7s}
+
+.vs2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.vcol{border-radius:20px;padding:24px;border:1px solid var(--line);background:#fff}
+.vcol ul{margin:12px 0 16px;padding-left:20px;line-height:1.9}
+.vcol.cold{color:var(--muted)}.vcol.cold ul{text-decoration:line-through;text-decoration-color:#cbd2e1}
+.vcol.warm{background:var(--ink);color:#e7eaf3;border-color:var(--ink)}
+.vtag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.vcol.warm .vtag{color:#b9b2ff}
+.vres{font-weight:800;font-size:18px}.vcol.warm .vres{color:#fff}
+
+.faq{display:grid;gap:10px;margin-top:16px;max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px}
+.faq p{margin:10px 0 0;color:var(--ink2)}
+.faq a{color:var(--accent);font-weight:600}
+
+@media(max-width:900px){.doorpath{grid-template-columns:1fr;justify-items:center}.doorpath .dnode{width:100%;max-width:420px}.dlink{width:3px;height:34px;transform:scaleY(0);transform-origin:top}.doorpath.in .dlink{transform:scaleY(1)}.vs2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.reveal,.dnode,.dlink,.mys{transition:none!important}}
+.wlead{font-size:clamp(16px,1.3vw,19px);color:var(--ink2);margin:0 0 28px}
 </style>
 </head>
 <body>
@@ -151,6 +190,32 @@ footer a{color:var(--accent);font-weight:600}
       </div>
     </div>
   </div>
+
+  <section id="doors" class="reveal">
+    <div class="eyebrow">How it plays out</div>
+    <h2>Nobody answers a cold email from a stranger. <em>Everybody answers a friend.</em></h2>
+    <p class="wlead">Watch what happens when you stop knocking on the front door.</p>
+    <div class="doorpath" id="doorpath">
+      <div class="dnode you"><span class="dav">You</span><b>You</b><small>Selling ads in AI chat apps</small></div>
+      <div class="dlink"></div>
+      <div class="dnode"><span class="dnum">Door 1</span><span class="dav c3">MC</span><b class="mys">Maya Chen</b><small>Someone you already know. Works at a brand sold on Nestwell.</small></div>
+      <div class="dlink"></div>
+      <div class="dnode"><span class="dnum">Door 2</span><span class="dav c5">SL</span><b class="mys">Sam Lee</b><small>Someone you've never met. Head of Performance Marketing. Maya talks to him every month.</small></div>
+      <div class="dlink"></div>
+      <div class="dnode goal"><span class="dnum">Door 3</span><span class="dav c1">DO</span><b class="mys">Dana Ortiz</b><small>The one who signs. CMO at Nestwell. Sam brings you in.</small></div>
+    </div>
+    <p class="sub" style="text-align:center;margin-top:14px;font-size:13px">Nestwell and everyone above are fictional. Your accounts get your real doors.</p>
+    <div class="ctas" style="margin-top:22px"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my three doors →</a></div>
+  </section>
+
+  <section class="reveal">
+    <div class="eyebrow">Same account. Two Mondays.</div>
+    <h2>Spray and pray, <em>or walk right in.</em></h2>
+    <div class="vs2">
+      <div class="vcol cold"><div class="vtag">The cold way</div><ul><li>Buy a list. Guess the email.</li><li>Send 40 versions of "quick question".</li><li>Get ignored by the CMO's inbox filter.</li><li>Try again next quarter.</li></ul><div class="vres">Result: silence.</div></div>
+      <div class="vcol warm"><div class="vtag">The <span data-brand>ThreeDoor</span> way</div><ul><li>See who you already know near the account.</li><li>Send one short ask to a friend, written for you.</li><li>Arrive introduced, with the right angle.</li><li>Get your next move, every day.</li></ul><div class="vres">Result: a conversation.</div></div>
+    </div>
+  </section>
 
   <section id="why">
     <div class="eyebrow">Why three doors</div>
@@ -231,6 +296,17 @@ footer a{color:var(--accent);font-weight:600}
     </div>
   </section>
 
+  <section class="reveal">
+    <div class="eyebrow">Questions people ask</div>
+    <h2>Fair questions.</h2>
+    <div class="faq">
+      <details><summary>Is it really free?</summary><p>Yes. The AI runs on your own Anthropic account, usually well under $1 per account. No card, no sign-up form.</p></details>
+      <details><summary>Is my data private?</summary><p>Your workspace is yours alone. Nobody else on the platform can see your accounts or your network, and we don't sell or share it.</p></details>
+      <details><summary>Does it break LinkedIn's rules?</summary><p>No. Nothing is read from LinkedIn automatically. You open your own search, and you choose what to paste back.</p></details>
+      <details><summary>What do I need?</summary><p>A list of target accounts and a LinkedIn account. Five minutes to set up.</p></details>
+    </div>
+  </section>
+
   <div class="final">
     <div class="eyebrow" style="color:#b9b2ff">Free to use</div>
     <h2>Your next account is three doors away. <em>Go find them.</em></h2>
@@ -257,6 +333,8 @@ addEventListener("scroll", () => {
   const f = fin.getBoundingClientRect();
   st.classList.toggle("show", hero.getBoundingClientRect().bottom < 0 && (f.top > innerHeight || f.bottom < 0));
 }, { passive: true });
+const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.25 }) : null;
+document.querySelectorAll(".reveal, #doorpath").forEach((el) => (io ? io.observe(el) : el.classList.add("in")));
 </script>
 </body>
 </html>
