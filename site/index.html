@@ -116,28 +116,26 @@ footer a{color:var(--accent);font-weight:600}
 @media(max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
 @media(max-width:900px){.hero,.feat{grid-template-columns:1fr}.g3,.g2{grid-template-columns:1fr}.feat .panel{order:2}.privacy{grid-template-columns:1fr}.sticky{display:flex}}
 @media(max-width:560px){.g4{grid-template-columns:1fr}.topcta .btn:not(.ai){display:none}.ctas .btn{width:100%}.hero{border-radius:22px}h1{letter-spacing:-1.4px}.kv{grid-template-columns:90px 1fr}}
+.heronote{margin:16px 0 0;font-size:14px;color:var(--muted)}.heronote a{color:var(--accent);font-weight:600}
+.stat{font-size:clamp(40px,4vw,56px);font-weight:800;letter-spacing:-2px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:900px){.hero .mock{display:none}}
 </style>
 </head>
 <body>
 <header class="top" id="top"><div class="wrap topin">
   <a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-opacity=".55"/></svg></span><span data-brand>ABM AI</span><span class="free">Free</span></a>
-  <nav class="links"><a href="#how">How it works</a><a href="#door">The door</a><a href="#play">The play</a><a href="#people">The people</a><a href="#next">Next move</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
+  <nav class="links"><a href="#why">Why three doors</a><a href="#how">How it works</a><a href="#door">The door</a><a href="#play">The play</a><a href="#people">The people</a><a href="#next">Next move</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
   <div class="topcta"><a class="btn" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free</a></div>
 </div></header>
 
 <main class="wrap">
   <div class="hero">
     <div>
-      <div class="badge"><i></i>ABM for SMBs and individuals · Free</div>
+      <div class="badge"><i></i>Free · ABM for SMBs and individuals</div>
       <h1>Every account is <em>three doors away.</em></h1>
-      <p class="lead"><b>1967:</b> Milgram shows any two people are about six handshakes apart. <b>2016:</b> Facebook runs the numbers. It's 3.5.<br>So the account you've chased for months? About three doors away. You just can't see them. <span data-brand>ABM AI</span> finds your way in and walks you through it, all the way to the deal.</p>
-      <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find your doors, free →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a></div>
-      <div class="checks">
-        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Free</span>
-        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>No sign-up form</span>
-        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Private workspace</span>
-        <span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Every fact has a source</span>
-      </div>
+      <p class="lead">Find your way in through people you already know, and follow it all the way to the deal.</p>
+      <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my doors, free →</a></div>
+      <p class="heronote">No sign-up form. Private workspace. <a href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example →</a></p>
     </div>
     <div class="mock" aria-label="Example account (fictional company)">
       <div class="mockbar"></div>
@@ -152,9 +150,18 @@ footer a{color:var(--accent);font-weight:600}
     </div>
   </div>
 
+  <section id="why">
+    <div class="head"><div><div class="eyebrow">Why three doors</div><h2>The world got smaller. <em>Your pipeline didn't notice.</em></h2></div></div>
+    <div class="grid g3">
+      <div class="card"><div class="stat">6</div><h3>1967 · Stanley Milgram</h3><p>Strangers pass letters hand to hand to reach a target. It takes about six handshakes.</p></div>
+      <div class="card"><div class="stat">3.5</div><h3>2016 · Facebook</h3><p>Facebook measures 1.6 billion people. The average distance between any two is about three and a half.</p></div>
+      <div class="card"><div class="stat">~3</div><h3>Today · Your account</h3><p>The one you've chased for months is about three doors away. You just can't see them. Now you can.</p></div>
+    </div>
+  </section>
+
   <section id="vs">
     <div class="privacy" style="background:var(--ink);border-color:var(--ink);grid-template-columns:1fr auto">
-      <div><b style="color:#fff;font-size:clamp(20px,2vw,28px);letter-spacing:-.5px">6sense tells you who's hot. <span data-brand>ABM AI</span> gets you in and lands the account.</b><p style="color:#b8bfd3">No spray and pray. No cold walls. Just the door in.</p></div>
+      <div><b style="color:#fff;font-size:clamp(20px,2vw,28px);letter-spacing:-.5px">Big ABM platforms tell you who's hot. <span data-brand>ABM AI</span> gets you in and lands the account.</b><p style="color:#b8bfd3">No spray and pray. No cold walls. Just the door in.</p></div>
       <a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Start free →</a>
     </div>
   </section>
@@ -226,13 +233,13 @@ footer a{color:var(--accent);font-weight:600}
     <div class="eyebrow" style="color:#b9b2ff">Free to use</div>
     <h2>Your next account is three doors away. <em>Go find them.</em></h2>
     <p>Upload your accounts and your network. Get the door, the play and the next move for each one. No credit card, no sign-up form.</p>
-    <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find your doors, free →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example first</a></div>
+    <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my doors, free →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example first</a></div>
   </div>
 
   <footer><div><span data-brand>ABM AI</span> · Free working prototype by Benji Margolese</div><div style="display:flex;gap:18px"><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a><a href="https://app.benjimargolese.com/" data-platform="/">Open the platform →</a></div></footer>
 </main>
 
-<div class="sticky" id="sticky"><span>Every account is three doors away. Free.</span><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free →</a></div>
+<div class="sticky" id="sticky"><span>Every account is three doors away.</span><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free →</a></div>
 
 <script>
 /* Single place to change the platform address and the product name */
