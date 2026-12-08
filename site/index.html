@@ -119,6 +119,8 @@ footer a{color:var(--accent);font-weight:600}
 .heronote{margin:16px 0 0;font-size:14px;color:var(--muted)}.heronote a{color:var(--accent);font-weight:600}
 .story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;position:relative}.beat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative}.beat:not(:last-child):after{content:"→";position:absolute;right:-14px;top:50%;transform:translateY(-50%);z-index:1;width:24px;height:24px;border-radius:50%;background:var(--bg);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:14px}.beat.now{background:var(--ink);border-color:var(--ink)}.beat.now h3{color:#fff}.beat.now p{color:#b8bfd3}.yr{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accentInk);background:var(--accentSoft);padding:4px 10px;border-radius:20px}.beat.now .yr{background:#ffffff1a;color:#c9c3ff}.beat h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.6px;margin:12px 0 6px}.beat p{margin:0;color:var(--muted);font-size:15px}.closer{margin-top:28px;text-align:center}@media(max-width:900px){.story{grid-template-columns:1fr}.beat:not(:last-child):after{content:"↓";right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%)}.closer{text-align:left}}
 @media(max-width:900px){.hero .mock{display:none}}
+.endcta{display:none}
+@media(max-width:900px){.endcta{display:block;margin:28px 0 8px}.endcta .btn{width:100%;justify-content:center}footer{padding-bottom:96px}}
 </style>
 </head>
 <body>
@@ -236,6 +238,7 @@ footer a{color:var(--accent);font-weight:600}
     <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my doors, free →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example first</a></div>
   </div>
 
+  <div class="endcta"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Start free: find my doors →</a></div>
   <footer><div><span data-brand>ThreeDoor</span> · Free working prototype by Benji Margolese</div><div style="display:flex;gap:18px"><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a><a href="https://app.benjimargolese.com/" data-platform="/">Open the platform →</a></div></footer>
 </main>
 
@@ -251,7 +254,8 @@ document.title = document.title.replace("ThreeDoor", BRAND);
 const bar = document.getElementById("top"), st = document.getElementById("sticky"), hero = document.querySelector(".hero"), fin = document.querySelector(".final");
 addEventListener("scroll", () => {
   bar.classList.toggle("scrolled", scrollY > 8);
-  st.classList.toggle("show", hero.getBoundingClientRect().bottom < 0 && fin.getBoundingClientRect().top > innerHeight);
+  const f = fin.getBoundingClientRect();
+  st.classList.toggle("show", hero.getBoundingClientRect().bottom < 0 && (f.top > innerHeight || f.bottom < 0));
 }, { passive: true });
 </script>
 </body>
