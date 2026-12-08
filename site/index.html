@@ -117,7 +117,7 @@ footer a{color:var(--accent);font-weight:600}
 @media(max-width:900px){.hero,.feat{grid-template-columns:1fr}.g3,.g2{grid-template-columns:1fr}.feat .panel{order:2}.privacy{grid-template-columns:1fr}.sticky{display:flex}}
 @media(max-width:560px){.g4{grid-template-columns:1fr}.topcta .btn:not(.ai){display:none}.ctas .btn{width:100%}.hero{border-radius:22px}h1{letter-spacing:-1.4px}.kv{grid-template-columns:90px 1fr}}
 .heronote{margin:16px 0 0;font-size:14px;color:var(--muted)}.heronote a{color:var(--accent);font-weight:600}
-.stat{font-size:clamp(40px,4vw,56px);font-weight:800;letter-spacing:-2px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;position:relative}.beat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative}.beat:not(:last-child):after{content:"→";position:absolute;right:-14px;top:50%;transform:translateY(-50%);z-index:1;width:24px;height:24px;border-radius:50%;background:var(--bg);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:14px}.beat.now{background:var(--ink);border-color:var(--ink)}.beat.now h3{color:#fff}.beat.now p{color:#b8bfd3}.yr{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accentInk);background:var(--accentSoft);padding:4px 10px;border-radius:20px}.beat.now .yr{background:#ffffff1a;color:#c9c3ff}.beat h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.6px;margin:12px 0 6px}.beat p{margin:0;color:var(--muted);font-size:15px}.closer{margin-top:28px;text-align:center}@media(max-width:900px){.story{grid-template-columns:1fr}.beat:not(:last-child):after{content:"↓";right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%)}.closer{text-align:left}}
 @media(max-width:900px){.hero .mock{display:none}}
 </style>
 </head>
@@ -151,12 +151,13 @@ footer a{color:var(--accent);font-weight:600}
   </div>
 
   <section id="why">
-    <div class="head"><div><div class="eyebrow">Why three doors</div><h2>The world got smaller. <em>Your pipeline got bigger.</em></h2></div></div>
-    <div class="grid g3">
-      <div class="card"><div class="stat">6</div><h3>1967 · Stanley Milgram</h3><p>Strangers pass letters hand to hand to reach a target. It takes about six handshakes.</p></div>
-      <div class="card"><div class="stat">3.5</div><h3>2016 · Facebook</h3><p>Facebook measures 1.6 billion people. The average distance between any two is about three and a half.</p></div>
-      <div class="card"><div class="stat">~3</div><h3>Today · Your account</h3><p>The one you've chased for months is about three doors away. You just can't see them. Now you can.</p></div>
+    <div class="eyebrow">Why three doors</div>
+    <div class="story">
+      <div class="beat"><span class="yr">1967</span><h3>Six handshakes.</h3><p>A Harvard experiment showed any two strangers are linked by about six people.</p></div>
+      <div class="beat"><span class="yr">2016</span><h3>Three and a half.</h3><p>Facebook measured its network. Social media shrank the gap.</p></div>
+      <div class="beat now"><span class="yr">Today</span><h3>Three doors.</h3><p>The person who can sign your deal is about three people from you. We find them, and get you through.</p></div>
     </div>
+    <h2 class="closer">The world got smaller. <em>Your pipeline got bigger.</em></h2>
   </section>
 
   <section id="vs">
