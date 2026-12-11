@@ -160,12 +160,36 @@ footer a{color:var(--accent);font-weight:600}
 @media(max-width:900px){.doorpath{grid-template-columns:1fr;justify-items:center}.doorpath .dnode{width:100%;max-width:420px}.dlink{width:3px;height:34px;transform:scaleY(0);transform-origin:top}.doorpath.in .dlink{transform:scaleY(1)}.vs2{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.reveal,.dnode,.dlink,.mys{transition:none!important}}
 .wlead{font-size:clamp(16px,1.3vw,19px);color:var(--ink2);margin:0 0 28px}
+
+/* intro trail card */
+.trailc{padding:18px 18px 16px}
+.tchead{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line2)}
+.tchead small{display:block;color:var(--muted);font-size:12px;font-weight:600}
+.tchead b{font-size:17px;letter-spacing:-.3px}
+.tgrade{font-size:11.5px;font-weight:700;color:var(--green);background:var(--greenSoft);padding:4px 10px;border-radius:20px;white-space:nowrap}
+.tpath{padding:14px 0 6px}
+.thop{display:flex;gap:12px;align-items:center}
+.thop b{font-size:14px}.thop small{display:block;color:var(--muted);font-size:12px}
+.tav{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:12px;color:#fff;flex:0 0 auto;background:var(--grad)}
+.tav.you{background:var(--ink)}.tav.c3{background:linear-gradient(135deg,#10b981,#0ea5e9)}.tav.c4{background:linear-gradient(135deg,#8b5cf6,#d946ef)}
+.thop.goal .tav{box-shadow:0 0 0 3px #fff,0 0 0 5px #5b4ef5}
+.tedge{margin:4px 0 4px 17px;padding:6px 0 6px 28px;border-left:2px dashed #cfd3de;font-size:12.5px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.tedge .tl{font-weight:600}.tedge small{flex-basis:100%;color:var(--muted);font-size:12px}
+.tst{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;text-transform:uppercase;letter-spacing:.3px}
+.tst.conf{background:var(--greenSoft);color:var(--green)}.tst.yours{background:var(--accentSoft);color:var(--accentInk)}.tst.likely{background:var(--amberSoft);color:#9a5a00}
+.tmsg{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12.5px;color:var(--ink2);line-height:1.5}
+.tmsg small{display:block;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;margin-bottom:3px}
+.tmsg.fwd{background:var(--accentSoft);border-color:#dcd8ff}
+.talt{margin-top:10px;display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.trange{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2);font-size:12.5px;color:var(--ink2)}
+@media(max-width:900px){.hero .trailc{display:block}}
+@media(max-width:560px){.trailc{padding:14px}.talt{align-items:flex-start}.ctas .btn{width:100%}}
 </style>
 </head>
 <body>
 <header class="top" id="top"><div class="wrap topin">
   <a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-opacity=".55"/></svg></span><span data-brand>ThreeDoor</span><span class="free">Free</span></a>
-  <nav class="links"><a href="#why">Why three doors</a><a href="#how">How it works</a><a href="#door">The door</a><a href="#play">The play</a><a href="#people">The people</a><a href="#next">Next move</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
+  <nav class="links"><a href="#how">How it works</a><a href="#door">The door</a><a href="#play">The play</a><a href="#people">The people</a><a href="#next">Next move</a><a href="#why">Why three doors</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
   <div class="topcta"><a class="btn" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a><a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Start free</a></div>
 </div></header>
 
@@ -174,20 +198,23 @@ footer a{color:var(--accent);font-weight:600}
     <div>
       <div class="badge"><i></i>Free · ABM for SMBs and individuals</div>
       <h1>Every account is <em>three doors away.</em></h1>
-      <p class="lead">Find your way in through people you already know, and follow it all the way to the deal.</p>
-      <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my doors, free →</a></div>
-      <p class="heronote">No sign-up form. Private workspace. <a href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example →</a></p>
+      <p class="lead">Find a warm intro to your next buyer, through people you already know. Then follow it all the way to the deal.</p>
+      <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/" data-platform="/">Find my doors, free →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a></div>
+      <p class="heronote"><b>You'll need:</b> a few target accounts and two minutes on LinkedIn. No sign-up form. Private workspace.</p>
     </div>
-    <div class="mock" aria-label="Example account (fictional company)">
-      <div class="mockbar"></div>
-      <div class="mockhead"><div class="avatar c2">N</div><div><b>Nestwell</b><small>Example account · Consumer ecommerce · Denver, CO</small></div><div class="ring"><span>82</span></div></div>
-      <div class="tabs"><span>1. Research</span><span class="on">2. Buying committee</span><span>3. Outreach kit</span><span>4. Next steps</span></div>
-      <div class="mockbody">
-        <div class="next"><b>↪</b>Your door: Maya Chen (your connection) works with Sam Lee's team</div>
-        <div class="person"><div class="avatar sm c3">SL</div><div><b>Sam Lee</b><small>Director, Performance Marketing</small><p>Cares about cost per new customer. Talk to first.</p></div><span class="role ch">Champion</span></div>
-        <div class="person"><div class="avatar sm c4">DO</div><div><b>Dana Ortiz</b><small>Chief Marketing Officer</small><p>First 90 days. Needs efficient growth, low risk.</p></div><span class="role eb">Economic buyer</span></div>
-        <div class="next"><b>1</b>Today: ask Maya for an email intro to Sam</div>
+    <div class="mock trailc" aria-label="Example intro trail (fictional people)">
+      <div class="tchead"><div><small>Nestwell · example account</small><b>Your way in to Dana Ortiz, CMO</b></div><span class="tgrade">Strong · 2 doors</span></div>
+      <div class="tpath">
+        <div class="thop"><span class="tav you">You</span><div><b>You</b></div></div>
+        <div class="tedge"><span class="tst yours">Your word</span><span class="tl">In your notes</span><small>"We worked together at Tripwise"</small></div>
+        <div class="thop"><span class="tav c3">AR</span><div><b>Ana Ruiz</b><small>VP Growth, Tripwise · the one to ask</small></div></div>
+        <div class="tedge"><span class="tst conf">Confirmed</span><span class="tl">Wrote together</span><small>Co-wrote "Retail media for family brands", 2025 · <u>source</u></small></div>
+        <div class="thop goal"><span class="tav c4">DO</span><div><b>Dana Ortiz</b><small>Chief Marketing Officer, Nestwell · signs the deal</small></div></div>
       </div>
+      <div class="tmsg"><small>Your ask to Ana</small>Hi Ana, I saw you and Dana Ortiz wrote the retail media report together. Would you be open to a short email intro? I'll send a two-line note you can forward.</div>
+      <div class="tmsg fwd"><small>Note Ana can forward</small>Dana, my old Tripwise colleague works on ads inside AI chat apps, where brands only pay for results. Worth a 15-minute swap?</div>
+      <div class="talt"><span class="tst likely">Likely</span>Another way in: Maya Chen → Tom Becker → Priya Raman. Same company, so check first.</div>
+      <div class="trange"><b>Also finds:</b> former colleagues · shared investors · podcast co-guests · shared boards · panels</div>
     </div>
   </div>
 
@@ -217,15 +244,7 @@ footer a{color:var(--accent);font-weight:600}
     </div>
   </section>
 
-  <section id="why">
-    <div class="eyebrow">Why three doors</div>
-    <div class="story">
-      <div class="beat"><span class="yr">1967</span><h3>Six handshakes.</h3><p>A Harvard experiment showed any two strangers are linked by about six people.</p></div>
-      <div class="beat"><span class="yr">2016</span><h3>Three and a half.</h3><p>Facebook measured its network. Social media shrank the gap.</p></div>
-      <div class="beat now"><span class="yr">Today</span><h3>Three doors.</h3><p>The person who can sign your deal is about three people from you. We find them, and get you through.</p></div>
-    </div>
-    <h2 class="closer">The world got smaller. <em>Your pipeline got bigger.</em></h2>
-  </section>
+  
 
   <section id="vs">
     <div class="privacy" style="background:var(--ink);border-color:var(--ink);grid-template-columns:1fr auto">
@@ -274,7 +293,7 @@ footer a{color:var(--accent);font-weight:600}
     <div class="feat" id="next">
       <div class="panel"><div class="next"><b>1</b>Ask Maya Chen for an intro to Sam Lee · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">2</b>Comment on Dana Ortiz's new-role post · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">3</b>Book 15 minutes with an ex-employee · this week</div></div>
       <div><h2 style="margin-top:0">The next move. Every day.</h2><p class="sub">Every account rolls up into one Today list: what to do, who to contact and why. Tick it off. Run the account again when things move.</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Ranked next steps for today, this week and next</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Who to work, in what order</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Landmines to avoid on the way to the deal</li></ul>
+        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Ranked next steps for today, this week and next</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Track every ask: forwarded, replied, meeting, deal</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Who to work, in what order</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Landmines to avoid on the way to the deal</li></ul>
         <a class="btn ai" href="https://app.benjimargolese.com/" data-platform="/">Get today's moves →</a></div>
     </div>
   </section>
@@ -287,11 +306,21 @@ footer a{color:var(--accent);font-weight:600}
     </div>
   </section>
 
+  <section id="why">
+    <div class="eyebrow">Why three doors</div>
+    <div class="story">
+      <div class="beat"><span class="yr">1967</span><h3>Six handshakes.</h3><p>A Harvard experiment showed any two strangers are linked by about six people.</p></div>
+      <div class="beat"><span class="yr">2016</span><h3>Three and a half.</h3><p>Facebook measured its network. Social media shrank the gap.</p></div>
+      <div class="beat now"><span class="yr">Today</span><h3>Three doors.</h3><p>The person who signs your deal is often only a few people from you. ThreeDoor helps you find which ones.</p></div>
+    </div>
+    <h2 class="closer">The world got smaller. <em>Your pipeline got bigger.</em></h2>
+  </section>
+
   <section class="soon">
-    <div class="head"><div><div class="eyebrow">Coming next</div><h2>Ask the network. Hop by hop.</h2><p class="sub">Today it finds your doors. Next, it helps you walk through them.</p></div></div>
+    <div class="head"><div><div class="eyebrow">Where it's going</div><h2>Ask the network. Hop by hop.</h2><p class="sub">Today, <span data-brand>ThreeDoor</span> finds the doors in your own network. Next, the network finds the ones you can't see. The more people join, the more doors open for everyone.</p></div></div>
     <div class="grid g3">
-      <div class="card"><h3>Intro exchange <span class="pillsoon">Coming next</span></h3><p>Opt in, and people on the platform can pass an intro along to the account you need.</p></div>
-      <div class="card"><h3>Hop tracking <span class="pillsoon">Coming next</span></h3><p>Follow every ask, hop by hop, from first intro to signed deal.</p></div>
+      <div class="card"><h3>Intro exchange <span class="pillsoon">Coming next</span></h3><p>Opt in, and someone on the platform who knows your buyer can pass your intro along. They stay anonymous until they say yes.</p></div>
+      <div class="card"><h3>Every ask grows it <span class="pillsoon">Coming next</span></h3><p>The friend you ask can add their own doors. Each intro makes the network bigger and every user's path shorter.</p></div>
       <div class="card"><h3>Email and calendar <span class="pillsoon">Coming next</span></h3><p>Find the relationships LinkedIn misses: who you actually email and meet.</p></div>
     </div>
   </section>
