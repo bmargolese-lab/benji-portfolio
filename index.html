@@ -70,7 +70,7 @@ h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.04em;line-height:1.1;margin
 /* product marketing */
 .pmm{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
-.panel h3{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 18px}
+.panel h4{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 18px}
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:18px}
 .steps li{display:grid;grid-template-columns:30px 1fr;gap:14px}
 .steps .num{margin:0}
@@ -81,6 +81,19 @@ h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.04em;line-height:1.1;margin
 .proof li:last-child{border-bottom:0;padding-bottom:0}
 .proof b{display:block;color:var(--a1);font-size:14px;margin-bottom:2px}
 .quote{margin:14px 0 0;padding:22px 26px;border-radius:18px;background:var(--soft);color:var(--ink);font-size:17px;font-weight:500}
+
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+.tab{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:2px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.tab .num{margin-bottom:12px}
+.tab b{color:var(--ink);font-size:17px;letter-spacing:-.015em}
+.tab>span:last-child{color:var(--muted);font-size:14px}
+.tab:hover{border-color:#d4d7f5}
+.tab.on{border-color:var(--a1);box-shadow:0 10px 30px rgba(99,102,241,.14)}
+.tab.on .num{background:var(--grad);color:#fff}
+.tabpanel{margin-bottom:28px}
+.js .tabpanel{display:none;margin-bottom:0}.js .tabpanel.on{display:block}
+.ptitle{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.03em;margin:22px 0 8px}
+.plead{color:var(--muted);font-size:16px;max-width:760px;margin:0 0 20px}
 
 /* ThreeDoor feature */
 .feature{background:#0f172a;border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center;position:relative;overflow:hidden;color:#cbd5e1}
@@ -128,7 +141,7 @@ footer{padding:56px 0 34px}
 .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:30px;padding-top:22px;font-size:13px;color:var(--muted)}
 a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
 
-@media(max-width:900px){.pmm{grid-template-columns:1fr}.herocard,.feature{grid-template-columns:1fr}.side{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.tabs{grid-template-columns:1fr 1fr}.pmm{grid-template-columns:1fr}.herocard,.feature{grid-template-columns:1fr}.side{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){
 .links a:not(.pill){display:none}.links .pill{padding:9px 14px;font-size:13px}
 .herocard{border-radius:22px}.side{grid-template-columns:1fr}
@@ -144,7 +157,6 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
   <div class="wrap">
     <a class="brand" href="#top"><span class="mark">BM</span>Benji Margolese</a>
     <nav class="links" aria-label="Main">
-      <a href="#product-marketing">Product Marketing</a>
       <a href="#expertise">Expertise</a>
       <a href="#threedoor">ThreeDoor</a>
       <a href="#experience">Experience</a>
@@ -181,48 +193,47 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
     </div>
   </div>
 
-  <section id="product-marketing">
-    <div class="wrap">
-      <div class="eyebrow">Product marketing</div>
-      <h2>Getting Sales and Marketing to tell the same story.</h2>
-      <p class="sub">For me, product marketing is about bringing Sales and Marketing together: agreeing on our positioning, our messaging and what makes us different, knowing our competitors, and making sure Sales can communicate our value. Most of all, it's helping prospects understand their pain and what it really costs them not to solve it.</p>
-      <div class="pmm">
-        <div class="panel">
-          <h3>How I approach it</h3>
-          <ol class="steps">
-            <li><span class="num">1</span><div><b>One shared story</b><span>Positioning, messaging and differentiation that Product, Marketing and Sales all stand behind.</span></div></li>
-            <li><span class="num">2</span><div><b>Know the competition</b><span>Who we're up against and where we win, shaped by what buyers and Sales are actually hearing.</span></div></li>
-            <li><span class="num">3</span><div><b>Equip Sales to sell it</b><span>Enablement and training that give reps the confidence to explain our value in their own words.</span></div></li>
-            <li><span class="num">4</span><div><b>Make the cost of inaction real</b><span>Helping each persona see their pain points and what it costs them to leave them unsolved.</span></div></li>
-          </ol>
-        </div>
-        <div class="panel">
-          <h3>Where I've done it</h3>
-          <ul class="proof">
-            <li><b>HiBob · B2B SaaS</b>Partnered with Product Marketing to adapt positioning and messaging for every persona in the buying committee, across account tiers and funnel stages. Built the enablement and training that took it to Sales in the US and UK and at global kickoffs.</li>
-            <li><b>Allot · Telecom &amp; cybersecurity</b>Wrote messaging for technically complex products in close partnership with Product Marketing and Sales, and shaped webinar narratives and decks for a demanding technical audience.</li>
-            <li><b>Velocity · New category, AI</b>Testing positioning for ads inside AI chat platforms in live conversations with senior buyers, and feeding objections, use cases and competitive signals back into the pitch.</li>
-            <li><b>Leibish &amp; Co. · Global eCommerce</b>Owned brand positioning and turned product expertise into content, PR and media narratives for global audiences.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="quote">My strength has always been bringing teams together and getting everyone pulling in the same direction.</p>
-    </div>
-  </section>
-
-  <section id="expertise" style="padding-top:0">
+  <section id="expertise">
     <div class="wrap">
       <div class="eyebrow">What I bring</div>
       <h2>Areas of expertise</h2>
-      <p class="sub">Where Product, Marketing and Sales meet: one clear story, told well to each buyer, and carried all the way to revenue.</p>
-      <div class="grid">
-        <article class="tile"><span class="num">1</span><h3>Positioning &amp; Messaging</h3><p>Clear positioning and differentiation, with messaging adapted for each persona, account tier and funnel stage.</p></article>
-        <article class="tile"><span class="num">2</span><h3>Sales Enablement</h3><p>Enablement materials and training for Sales teams in the US and UK, including sessions at global sales kickoffs.</p></article>
-        <article class="tile"><span class="num">3</span><h3>Competitive &amp; Market Insight</h3><p>Turning buyer conversations, Sales feedback and intent data into a sharper read on competitors and objections.</p></article>
-        <article class="tile"><span class="num">4</span><h3>Buyer Pain &amp; Value</h3><p>Mapping the buying committee and helping each person see their pain and what it costs them not to solve it.</p></article>
-        <article class="tile"><span class="num">5</span><h3>Account-Based Marketing</h3><p>Tiered ABM across SMB and enterprise: audiences, personas, intent signals, messaging and channel mix.</p></article>
-        <article class="tile"><span class="num">6</span><h3>GTM Strategy &amp; AI</h3><p>Segments, market entry and Sales alignment, with AI tools from a custom GPT for Sales meetings to ThreeDoor.</p></article>
+      <p class="sub">Where Product, Marketing and Sales meet: one clear story, the right accounts, and a plan that carries all the way to revenue.</p>
+      <div class="tabs" role="tablist"><a class="tab" role="tab" href="#product-marketing" data-tab="product-marketing"><span class="num">1</span><b>Product Marketing</b><span>Positioning, messaging and enablement</span></a><a class="tab" role="tab" href="#leadership" data-tab="leadership"><span class="num">2</span><b>Marketing Leadership</b><span>Building and running marketing</span></a><a class="tab" role="tab" href="#abm" data-tab="abm"><span class="num">3</span><b>Account-Based Marketing</b><span>Right accounts, whole buying committee</span></a><a class="tab" role="tab" href="#gtm" data-tab="gtm"><span class="num">4</span><b>GTM Strategy</b><span>Where to play and how to win</span></a></div>
+      <div class="panels">
+        <div class="tabpanel" id="product-marketing" role="tabpanel" aria-label="Product Marketing">
+          <h3 class="ptitle">Getting Sales and Marketing to tell the same story.</h3>
+          <p class="plead">For me, product marketing is about bringing Sales and Marketing together: agreeing on our positioning, our messaging and what makes us different, knowing our competitors, and making sure Sales can communicate our value. Most of all, it's helping prospects understand their pain and what it really costs them not to solve it.</p>
+          <div class="pmm">
+            <div class="panel"><h4>How I approach it</h4><ol class="steps"><li><span class="num">1</span><div><b>One shared story</b><span>Positioning, messaging and differentiation that Product, Marketing and Sales all stand behind.</span></div></li><li><span class="num">2</span><div><b>Know the competition</b><span>Who we're up against and where we win, shaped by what buyers and Sales are actually hearing.</span></div></li><li><span class="num">3</span><div><b>Equip Sales to sell it</b><span>Enablement and training that give reps the confidence to explain our value in their own words.</span></div></li><li><span class="num">4</span><div><b>Make the cost of inaction real</b><span>Helping each persona see their pain points and what it costs them to leave them unsolved.</span></div></li></ol></div>
+            <div class="panel"><h4>Where I've done it</h4><ul class="proof"><li><b>HiBob · B2B SaaS</b>Partnered with Product Marketing to adapt positioning and messaging for every persona in the buying committee, across account tiers and funnel stages. Built the enablement and training that took it to Sales in the US and UK and at global kickoffs.</li><li><b>Allot · Telecom &amp; cybersecurity</b>Wrote messaging for technically complex products in close partnership with Product Marketing and Sales, and shaped webinar narratives and decks for a demanding technical audience.</li><li><b>Velocity · New category, AI</b>Testing positioning for ads inside AI chat platforms in live conversations with senior buyers, and feeding objections, use cases and competitive signals back into the pitch.</li><li><b>Leibish &amp; Co. · Global eCommerce</b>Owned brand positioning and turned product expertise into content, PR and media narratives for global audiences.</li></ul></div>
+          </div>
+        </div>
+        <div class="tabpanel" id="leadership" role="tabpanel" aria-label="Marketing Leadership">
+          <h3 class="ptitle">Marketing the business can measure, with everyone pulling the same way.</h3>
+          <p class="plead">Fifteen years across luxury eCommerce, cybersecurity, telecom, computer vision and HR tech, from building a marketing function from zero to running programs inside a fast-scaling SaaS company.</p>
+          <div class="pmm">
+            <div class="panel"><h4>How I approach it</h4><ol class="steps"><li><span class="num">1</span><div><b>Start from revenue</b><span>Plans tied to pipeline and closed-won deals, not activity and clicks.</span></div></li><li><span class="num">2</span><div><b>Build what is missing</b><span>Stand up the function, the process or the tool when it does not exist yet.</span></div></li><li><span class="num">3</span><div><b>Lead across teams</b><span>Get Sales, Product, SDRs and Marketing working from one plan.</span></div></li><li><span class="num">4</span><div><b>Extend the team with partners</b><span>Brief and manage agencies and vendors so a lean team delivers like a bigger one.</span></div></li></ol></div>
+            <div class="panel"><h4>Where I've done it</h4><ul class="proof"><li><b>Leibish &amp; Co. · Director of Content Marketing &amp; Communications</b>Built the marketing and communications function from zero over seven years. Managed a small in-house team and several agencies, and represented the brand with global press and at trade shows in Hong Kong, Las Vegas, Basel and Los Angeles.</li><li><b>Cipia · Director of Marketing</b>Led marketing in the company's public-listing year: vendors, launch reporting, communications and trade shows.</li><li><b>Allot · Digital Marketing Manager</b>Ran global campaigns and thought leadership for a company serving 500+ telecom providers, managing agencies and vendors across content, events and digital.</li><li><b>HiBob · Senior ABM Manager</b>Led cross-functional ABM work with Sales, SDRs and Product Marketing, and managed the vendors behind it.</li></ul></div>
+          </div>
+        </div>
+        <div class="tabpanel" id="abm" role="tabpanel" aria-label="Account-Based Marketing">
+          <h3 class="ptitle">Picking the right accounts and reaching the whole buying committee.</h3>
+          <p class="plead">ABM works when Marketing and Sales agree on which accounts matter, who in each one makes the decision, and what each of those people needs to hear.</p>
+          <div class="pmm">
+            <div class="panel"><h4>How I approach it</h4><ol class="steps"><li><span class="num">1</span><div><b>Tier the accounts</b><span>Fit and intent decide where the effort and budget go.</span></div></li><li><span class="num">2</span><div><b>Map the buying committee</b><span>Who matters in each account and what each person cares about.</span></div></li><li><span class="num">3</span><div><b>Personalize at scale</b><span>Messaging and web experiences adapted to each account and persona.</span></div></li><li><span class="num">4</span><div><b>Run it with Sales</b><span>Weekly sessions that turn account intelligence into plays and deal progression.</span></div></li></ol></div>
+            <div class="panel"><h4>Where I've done it</h4><ul class="proof"><li><b>HiBob · Global HR platform</b>Brought in to build the ABM motion: onboarded and set up 6sense, built the ABM framework and launched it to the Sales teams. Ran tiered ABM across SMB and enterprise, launched account-level web personalization with Mutiny and built a custom GPT for account insights used in Sales meetings.</li><li><b>HiBob · Results</b>Contributed to programs that grew new-business ARR from ~$50M to $100M+, lifted ICP closed-won rates from 24% to 40% and tripled average deal size in priority accounts.</li><li><b>ThreeDoor · My own build</b>Designed and built a free ABM app that finds warm paths into target accounts and drafts messaging for each persona.</li><li><b>Velocity · AI-assisted account briefs</b>Research on each target account turned into persona-specific messaging and an outreach playbook.</li></ul></div>
+          </div>
+        </div>
+        <div class="tabpanel" id="gtm" role="tabpanel" aria-label="GTM Strategy">
+          <h3 class="ptitle">Deciding where to play and how to win, then making it work in market.</h3>
+          <p class="plead">Good go-to-market is a set of clear choices: which segments to go after first, which accounts to prioritize, what to say to them, and how quickly the market tells you whether you were right.</p>
+          <div class="pmm">
+            <div class="panel"><h4>How I approach it</h4><ol class="steps"><li><span class="num">1</span><div><b>Choose the segments</b><span>Where we can win first, and where to wait.</span></div></li><li><span class="num">2</span><div><b>Prioritize the accounts</b><span>Focus the team on the accounts most likely to buy.</span></div></li><li><span class="num">3</span><div><b>Test it in market</b><span>Live conversations with real buyers before scaling a message.</span></div></li><li><span class="num">4</span><div><b>Feed it back</b><span>Objections and market signals that sharpen the pitch every week.</span></div></li></ol></div>
+            <div class="panel"><h4>Where I've done it</h4><ul class="proof"><li><b>Velocity · US &amp; UK market entry</b>Advise the founding team on go-to-market for a new category: target segments, account prioritization and messaging. Run outbound to senior decision-makers by phone, email and LinkedIn, and built a lean GTM operating system with account briefs, a pipeline tracker and multi-touch cadences.</li><li><b>HiBob · Scaling SaaS</b>Part of the GTM programs behind new-business ARR growth from ~$50M to $100M+, with US and UK Sales teams.</li><li><b>Allot · Global B2B</b>Turned positioning for technically complex products into global GTM campaigns.</li><li><b>Penguin Strategies · B2B tech clients</b>Strategic lead for several tech clients across targeting, messaging, execution and reporting.</li></ul></div>
+          </div>
+        </div>
       </div>
+      <p class="quote">My strength has always been bringing teams together and getting everyone pulling in the same direction.</p>
     </div>
   </section>
 
@@ -316,6 +327,14 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
   </div>
 </footer>
 <script>
+document.documentElement.classList.add('js');
+(function(){var tabs=[].slice.call(document.querySelectorAll('.tab')),ids=tabs.map(function(t){return t.dataset.tab});
+function show(id,scroll){tabs.forEach(function(t){var on=t.dataset.tab===id;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+document.querySelectorAll('.tabpanel').forEach(function(p){p.classList.toggle('on',p.id===id)});
+if(scroll)document.getElementById('expertise').scrollIntoView();}
+tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.dataset.tab);history.replaceState(null,'','#'+t.dataset.tab)})});
+var h=location.hash.slice(1);if(ids.indexOf(h)>-1){show(h,true)}else{show(ids[0])}
+addEventListener('hashchange',function(){var h=location.hash.slice(1);if(ids.indexOf(h)>-1)show(h,true)});})();
 document.getElementById('year').textContent=new Date().getFullYear();
 var h=document.getElementById('hdr');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>8)},{passive:true});
 </script>
