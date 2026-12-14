@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Benji Margolese | Senior Marketing Leader: Demand Gen, ABM & GTM</title>
-<meta name="description" content="Benji Margolese: senior B2B marketing leader in demand generation, account-based marketing and go-to-market. Builder of ThreeDoor, a free ABM app.">
+<title>Benji Margolese | Senior Marketing Leader: Product Marketing, ABM & GTM</title>
+<meta name="description" content="Benji Margolese: senior B2B marketing leader in product marketing, account-based marketing and go-to-market: positioning, messaging and sales enablement. Builder of ThreeDoor, a free ABM app.">
 <meta property="og:title" content="Benji Margolese | Senior Marketing Leader">
-<meta property="og:description" content="Demand generation, ABM and GTM for B2B SaaS. Pipeline programs that Sales trusts.">
+<meta property="og:description" content="Product marketing, ABM and GTM for B2B SaaS. Positioning that Sales can sell.">
 <meta property="og:image" content="https://benjimargolese.com/threedoor-preview.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -67,6 +67,21 @@ h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.04em;line-height:1.1;margin
 .tile h3{font-size:18px;margin-bottom:6px;letter-spacing:-.015em}
 .tile p{margin:0;color:var(--muted);font-size:15px}
 
+/* product marketing */
+.pmm{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.panel h3{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 18px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:14px}
+.steps .num{margin:0}
+.steps b{display:block;color:var(--ink);font-size:16px}
+.steps span{color:var(--muted);font-size:15px}
+.proof{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.proof li{padding-bottom:16px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.proof li:last-child{border-bottom:0;padding-bottom:0}
+.proof b{display:block;color:var(--a1);font-size:14px;margin-bottom:2px}
+.quote{margin:14px 0 0;padding:22px 26px;border-radius:18px;background:var(--soft);color:var(--ink);font-size:17px;font-weight:500}
+
 /* ThreeDoor feature */
 .feature{background:#0f172a;border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center;position:relative;overflow:hidden;color:#cbd5e1}
 .feature:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 0%,rgba(124,92,255,.35),transparent 55%);pointer-events:none}
@@ -113,7 +128,7 @@ footer{padding:56px 0 34px}
 .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:30px;padding-top:22px;font-size:13px;color:var(--muted)}
 a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
 
-@media(max-width:900px){.herocard,.feature{grid-template-columns:1fr}.side{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.pmm{grid-template-columns:1fr}.herocard,.feature{grid-template-columns:1fr}.side{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){
 .links a:not(.pill){display:none}.links .pill{padding:9px 14px;font-size:13px}
 .herocard{border-radius:22px}.side{grid-template-columns:1fr}
@@ -129,10 +144,11 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
   <div class="wrap">
     <a class="brand" href="#top"><span class="mark">BM</span>Benji Margolese</a>
     <nav class="links" aria-label="Main">
+      <a href="#product-marketing">Product Marketing</a>
       <a href="#expertise">Expertise</a>
       <a href="#threedoor">ThreeDoor</a>
       <a href="#experience">Experience</a>
-      <a href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV.pdf">CV</a>
+      <a href="#contact">CV</a>
       <a href="#contact" class="pill">Let's talk</a>
     </nav>
   </div>
@@ -142,17 +158,18 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
   <div class="wrap hero">
     <div class="herocard">
       <div>
-        <div class="eyebrow">Demand generation · ABM · GTM · B2B SaaS</div>
-        <h1>Pipeline programs that <span class="grad">Sales trusts.</span></h1>
-        <p class="lead">I'm a B2B marketing leader with 15 years in marketing, the last 8 in technology and SaaS. I build tiered ABM, intent-led targeting and messaging that holds up with a full buying committee.</p>
+        <div class="eyebrow">Product marketing · ABM · GTM · B2B SaaS</div>
+        <h1>Positioning that <span class="grad">Sales can sell.</span></h1>
+        <p class="lead">I'm a senior B2B marketing leader with 15 years in marketing, the last 8 in technology and SaaS. I bring Sales and Marketing together around one story: clear positioning and differentiation, messaging for every persona in the buying committee, and the enablement that takes it into the field.</p>
         <div class="buttons">
           <a class="btn primary" href="#contact">Let's talk →</a>
-          <a class="btn ghost" href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV.pdf">↓ Download CV</a>
+          <a class="btn ghost" href="Benji_Margolese_CV_Product_Marketing.pdf" download="Benji_Margolese_CV_Product_Marketing.pdf">↓ Product Marketing CV</a>
+          <a class="btn ghost" href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV_Marketing_Leadership.pdf">↓ Marketing Leadership CV</a>
           <a class="btn ghost" href="https://www.linkedin.com/in/benji-margolese/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
         <div class="who">
           <img src="benji-headshot.jpg" alt="Benji Margolese" width="56" height="56">
-          <div><b>Benji Margolese</b><span>Senior Marketing Leader · Israel · Open to global roles</span></div>
+          <div><b>Benji Margolese</b><span>Senior Marketing Leader · Product Marketing &amp; ABM · Israel</span></div>
         </div>
       </div>
       <div class="side">
@@ -164,18 +181,47 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
     </div>
   </div>
 
-  <section id="expertise">
+  <section id="product-marketing">
+    <div class="wrap">
+      <div class="eyebrow">Product marketing</div>
+      <h2>Getting Sales and Marketing to tell the same story.</h2>
+      <p class="sub">For me, product marketing is about bringing Sales and Marketing together: agreeing on our positioning, our messaging and what makes us different, knowing our competitors, and making sure Sales can communicate our value. Most of all, it's helping prospects understand their pain and what it really costs them not to solve it.</p>
+      <div class="pmm">
+        <div class="panel">
+          <h3>How I approach it</h3>
+          <ol class="steps">
+            <li><span class="num">1</span><div><b>One shared story</b><span>Positioning, messaging and differentiation that Product, Marketing and Sales all stand behind.</span></div></li>
+            <li><span class="num">2</span><div><b>Know the competition</b><span>Who we're up against and where we win, shaped by what buyers and Sales are actually hearing.</span></div></li>
+            <li><span class="num">3</span><div><b>Equip Sales to sell it</b><span>Enablement and training that give reps the confidence to explain our value in their own words.</span></div></li>
+            <li><span class="num">4</span><div><b>Make the cost of inaction real</b><span>Helping each persona see their pain points and what it costs them to leave them unsolved.</span></div></li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Where I've done it</h3>
+          <ul class="proof">
+            <li><b>HiBob · B2B SaaS</b>Partnered with Product Marketing to adapt positioning and messaging for every persona in the buying committee, across account tiers and funnel stages. Built the enablement and training that took it to Sales in the US and UK and at global kickoffs.</li>
+            <li><b>Allot · Telecom &amp; cybersecurity</b>Wrote messaging for technically complex products in close partnership with Product Marketing and Sales, and shaped webinar narratives and decks for a demanding technical audience.</li>
+            <li><b>Velocity · New category, AI</b>Testing positioning for ads inside AI chat platforms in live conversations with senior buyers, and feeding objections, use cases and competitive signals back into the pitch.</li>
+            <li><b>Leibish &amp; Co. · Global eCommerce</b>Owned brand positioning and turned product expertise into content, PR and media narratives for global audiences.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="quote">My strength has always been bringing teams together and getting everyone pulling in the same direction.</p>
+    </div>
+  </section>
+
+  <section id="expertise" style="padding-top:0">
     <div class="wrap">
       <div class="eyebrow">What I bring</div>
       <h2>Areas of expertise</h2>
-      <p class="sub">Where Marketing, Sales and strategy meet: picking the right accounts, saying the right thing to each person, and turning it into pipeline.</p>
+      <p class="sub">Where Product, Marketing and Sales meet: one clear story, told well to each buyer, and carried all the way to revenue.</p>
       <div class="grid">
-        <article class="tile"><span class="num">1</span><h3>Demand Generation</h3><p>Pipeline programs built around the accounts Sales actually wants, measured on opportunities, not clicks.</p></article>
-        <article class="tile"><span class="num">2</span><h3>Account-Based Marketing</h3><p>Tiered ABM across SMB and enterprise: audiences, buying-committee personas, intent signals, messaging and channel mix.</p></article>
-        <article class="tile"><span class="num">3</span><h3>GTM Strategy</h3><p>Target segments, account prioritization and market entry, including US and UK go-to-market for early-stage teams.</p></article>
-        <article class="tile"><span class="num">4</span><h3>Pipeline &amp; Revenue Alignment</h3><p>Weekly working sessions with Sales and SDRs that turn account intelligence into priorities, plays and deal progression.</p></article>
-        <article class="tile"><span class="num">5</span><h3>Sales Enablement</h3><p>Enablement materials and training for Sales teams in the US and UK, including sessions at global sales kickoffs.</p></article>
-        <article class="tile"><span class="num">6</span><h3>AI-Assisted Marketing</h3><p>Account briefs, personalization and insight tools built with AI, from a custom GPT for Sales meetings to ThreeDoor.</p></article>
+        <article class="tile"><span class="num">1</span><h3>Positioning &amp; Messaging</h3><p>Clear positioning and differentiation, with messaging adapted for each persona, account tier and funnel stage.</p></article>
+        <article class="tile"><span class="num">2</span><h3>Sales Enablement</h3><p>Enablement materials and training for Sales teams in the US and UK, including sessions at global sales kickoffs.</p></article>
+        <article class="tile"><span class="num">3</span><h3>Competitive &amp; Market Insight</h3><p>Turning buyer conversations, Sales feedback and intent data into a sharper read on competitors and objections.</p></article>
+        <article class="tile"><span class="num">4</span><h3>Buyer Pain &amp; Value</h3><p>Mapping the buying committee and helping each person see their pain and what it costs them not to solve it.</p></article>
+        <article class="tile"><span class="num">5</span><h3>Account-Based Marketing</h3><p>Tiered ABM across SMB and enterprise: audiences, personas, intent signals, messaging and channel mix.</p></article>
+        <article class="tile"><span class="num">6</span><h3>GTM Strategy &amp; AI</h3><p>Segments, market entry and Sales alignment, with AI tools from a custom GPT for Sales meetings to ThreeDoor.</p></article>
       </div>
     </div>
   </section>
@@ -213,15 +259,15 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
       <h2>Where I've made an impact.</h2>
       <p class="sub">15 years in marketing, the last 8 in B2B technology and SaaS.</p>
       <div class="jobs">
-        <article class="job"><div class="year">Nov 2026 – Present</div><div><h3>GTM Advisor (contract)<span class="now">Now</span></h3><div class="company">Velocity · Ads inside AI chat platforms</div><p>Advise the founding team on US and UK go-to-market: segments, account prioritization and outbound messaging. Run outbound to senior decision-makers across phone, email and LinkedIn, and built a lean GTM operating system with AI-assisted account briefs, a pipeline tracker and multi-touch cadences.</p></div></article>
-        <article class="job"><div class="year">2022 – 2025</div><div><h3>Senior Account-Based Marketing Manager</h3><div class="company">HiBob · Global HR platform, 3,000+ companies</div><p>Owned tiered ABM across SMB and enterprise. Turned account intelligence into weekly outreach priorities with Sales and SDRs, launched account-level web personalization, built a custom GPT for account insights and trained Sales teams in the US and UK. Contributed to programs that grew new-business ARR from ~$50M to $100M+.</p></div></article>
+        <article class="job"><div class="year">Nov 2026 – Present</div><div><h3>GTM Advisor (contract)<span class="now">Now</span></h3><div class="company">Velocity · Ads inside AI chat platforms</div><p>Advise the founding team on positioning, messaging and US and UK go-to-market for a new category. Test the pitch in live conversations with senior buyers by phone, email and LinkedIn, feed objections, use cases and competitive signals back into the messaging, and built AI-assisted account briefs and an outreach playbook.</p></div></article>
+        <article class="job"><div class="year">2022 – 2025</div><div><h3>Senior Account-Based Marketing Manager</h3><div class="company">HiBob · Global HR platform, 3,000+ companies</div><p>Owned tiered ABM across SMB and enterprise and partnered with Product Marketing to adapt positioning and messaging for each persona in the buying committee. Built enablement and trained Sales teams in the US and UK, ran weekly sessions with Sales and SDRs, launched account-level web personalization and built a custom GPT for account insights. Contributed to programs that grew new-business ARR from ~$50M to $100M+.</p></div></article>
         <article class="job"><div class="year">2021</div><div><h3>Director of Marketing</h3><div class="company">Cipia · Computer vision</div><p>Six-month role in the company's public-listing year, covering vendors, launch reporting, communications and trade shows.</p></div></article>
-        <article class="job"><div class="year">2019 – 2021</div><div><h3>Digital Marketing Manager</h3><div class="company">Allot · Network intelligence &amp; cybersecurity</div><p>Built global GTM campaigns and thought leadership (webinar series, brand video, company podcast) for technically complex products, and managed agencies and vendors across content, events and digital.</p></div></article>
+        <article class="job"><div class="year">2019 – 2021</div><div><h3>Digital Marketing Manager</h3><div class="company">Allot · Network intelligence &amp; cybersecurity</div><p>Wrote messaging for technically complex telecom and cybersecurity products in close partnership with Product Marketing and Sales, shaped webinar narratives and decks, and turned positioning into global campaigns, a webinar series, brand video and the company podcast.</p></div></article>
         <article class="job"><div class="year">2018 – 2019</div><div><h3>Senior Marketing Consultant</h3><div class="company">Penguin Strategies · B2B technology agency</div><p>Strategic lead for several tech clients across targeting, messaging, execution and client reporting.</p></div></article>
-        <article class="job"><div class="year">2011 – 2018</div><div><h3>Director of Content Marketing &amp; Communications</h3><div class="company">Leibish &amp; Co. · Global luxury eCommerce</div><p>Built the marketing and communications function from zero: positioning, content, email, PR and lifecycle programs, with trade shows in Hong Kong, Las Vegas, Basel and Los Angeles.</p></div></article>
+        <article class="job"><div class="year">2011 – 2018</div><div><h3>Director of Content Marketing &amp; Communications</h3><div class="company">Leibish &amp; Co. · Global luxury eCommerce</div><p>Built the marketing function from zero and owned brand positioning, turning product expertise into content, email, PR and media narratives, with trade shows in Hong Kong, Las Vegas, Basel and Los Angeles.</p></div></article>
       </div>
       <div class="chips" aria-label="Skills">
-        <span>Demand Generation</span><span>Account-Based Marketing</span><span>GTM Strategy</span><span>Pipeline &amp; Revenue Alignment</span><span>Sales Enablement</span><span>Messaging &amp; Positioning</span><span>AI-Assisted Marketing</span>
+        <span>Product Marketing</span><span>Messaging &amp; Positioning</span><span>Sales Enablement</span><span>Competitive Insight</span><span>Account-Based Marketing</span><span>GTM Strategy</span><span>Sales &amp; Marketing Alignment</span><span>Demand Generation</span><span>AI-Assisted Marketing</span>
       </div>
     </div>
   </section>
@@ -230,12 +276,13 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
     <div class="wrap">
       <div class="cta">
         <div class="eyebrow" style="color:#a5b4fc">Let's work together</div>
-        <h2>Need someone who turns account insight into pipeline?</h2>
-        <p>Open to senior marketing leadership roles in demand generation, ABM and GTM.</p>
+        <h2>Need Sales and Marketing pulling in the same direction?</h2>
+        <p>Open to senior product marketing, ABM and marketing leadership roles. I'd love to sit down, share some of my experience and talk about how I'd bring that approach to your team.</p>
         <div class="buttons">
           <a class="btn primary" href="mailto:bmargolese@gmail.com">Email me →</a>
           <a class="btn ghost" href="https://wa.me/972546910012" target="_blank" rel="noopener">WhatsApp ↗</a>
-          <a class="btn ghost" href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV.pdf">↓ CV (PDF)</a>
+          <a class="btn ghost" href="Benji_Margolese_CV_Product_Marketing.pdf" download="Benji_Margolese_CV_Product_Marketing.pdf">↓ Product Marketing CV</a>
+          <a class="btn ghost" href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV_Marketing_Leadership.pdf">↓ Marketing Leadership CV</a>
         </div>
         <div class="facts"><span>Based in Israel</span><span>Open to international travel</span><span>English (native) · Hebrew (professional)</span><span>Canadian / Israeli citizen</span></div>
       </div>
@@ -248,12 +295,13 @@ a:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px;border-radius:6px}
     <div class="fgrid">
       <div>
         <a class="brand" href="#top" style="margin:0"><span class="mark">BM</span>Benji Margolese</a>
-        <p>Senior marketing leader in demand generation, ABM and GTM for B2B SaaS.</p>
+        <p>Senior marketing leader in product marketing, ABM and GTM for B2B SaaS.</p>
       </div>
       <div>
         <h4>Me</h4>
         <a href="#experience">Experience</a>
-        <a href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV.pdf">Download CV</a>
+        <a href="Benji_Margolese_CV_Product_Marketing.pdf" download="Benji_Margolese_CV_Product_Marketing.pdf">Product Marketing CV</a>
+        <a href="Benji_Margolese_Resume.pdf" download="Benji_Margolese_CV_Marketing_Leadership.pdf">Marketing Leadership CV</a>
         <a href="https://www.linkedin.com/in/benji-margolese/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="#contact">Contact</a>
       </div>
