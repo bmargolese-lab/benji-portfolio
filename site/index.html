@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ThreeDoor | Say what hurts. Talk to someone who already fixed it</title>
-<meta name="description" content="ABM for SMBs and individuals, in private beta. Upload your accounts and your network. Find the warm way into each account, the play, what to say to each person and your next move every day.">
+<title>ThreeDoor | Got a problem to solve? Talk to someone who already solved it</title>
+<meta name="description" content="Got a problem to solve? ThreeDoor finds the tools that fit and a warm intro to someone who already uses them. Private beta.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -190,184 +190,92 @@ footer a{color:var(--accent);font-weight:600}
 .buy3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
 .b3{background:#fff;border:1px solid #e7e9f0;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}.b3 span{color:#6b7385;font-size:14.5px}
 @media(max-width:900px){.buy3{grid-template-columns:1fr}}
+.painpick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}.pplbl{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-right:2px}
+.pp{font:inherit;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
+.pp:hover{border-color:var(--accent)}.pp.on{background:var(--accentSoft);border-color:#d9d4ff;color:var(--accentInk)}
+#faq .faq{max-width:760px}
+@media(max-width:600px){.hero h1{font-size:34px;line-height:1.1}.lead{font-size:16px}.painpick{gap:6px}.pp{font-size:13px;padding:6px 10px}}
 </style>
 </head>
 <body>
 <header class="top" id="top"><div class="wrap topin">
   <a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-opacity=".55"/></svg></span><span data-brand>ThreeDoor</span><span class="free">Beta</span></a>
-  <nav class="links"><a href="#buying">For buyers</a><a href="#how">How it works</a><a href="#door">The door</a><a href="#play">The play</a><a href="#people">The people</a><a href="#next">Next move</a><a href="#why">Why three doors</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
-  <div class="topcta"><a class="login" href="https://app.benjimargolese.com/#/login" data-platform="/#/login">Log in</a><a class="btn" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example</a><a class="btn ai" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite</a></div>
+  <nav class="links"><a href="#buying">For buyers</a><a href="#selling">For sellers</a><a href="#faq">Questions</a><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a></nav>
+  <div class="topcta"><a class="login" href="https://app.benjimargolese.com/#/login" data-platform="/#/login">Log in</a><a class="btn ai" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying</a></div>
 </div></header>
 
 <main class="wrap">
   <div class="hero">
     <div>
-      <div class="badge"><i></i>Private beta · For buyers, and the people who sell to them</div>
-      <h1>Say what hurts. <em>Talk to someone who already fixed it.</em></h1>
-      <p class="lead">Tell ThreeDoor the problem you're trying to solve. You get the tools that fit, why in plain words with one honest catch, and a warm way to someone who already uses each one, for a 20 minute honest chat. Nobody pays to be on the list.</p>
+      <div class="badge"><i></i>Private beta</div>
+      <!-- The headline, the line under it and the example change with the problem picked below, or with ?pain= in the link. -->
+      <h1 id="hHead">Got a problem to solve? <em>Talk to someone who already solved it.</em></h1>
+      <p class="lead" id="hLead">Tell us the problem. We find the tools that fit, and a warm way to someone who already uses them.</p>
+      <div class="painpick" role="group" aria-label="Pick your problem"><span class="pplbl">Your problem</span>
+        <button class="pp" data-pain="free-tier">Our free tier earns nothing</button><button class="pp" data-pain="cpa">Paying per click, not per result</button><button class="pp" data-pain="">Something else</button></div>
       <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying →</a><a class="btn big" href="https://app.benjimargolese.com/#/waitlist?door=sell" data-platform="/#/waitlist?door=sell">I'm selling</a></div>
-      <p class="heronote"><b>Private beta, invite-only for now.</b> Pick buying or selling and request an invite. You can add the other later.</p>
+      <p class="heronote">Invite-only for now.</p>
     </div>
     <div class="mock trailc" aria-label="Example for a buyer (fictional people)">
-      <div class="tchead"><div><small>Nestwell AI · example buyer</small><b>Your pain: our free tier costs money and earns nothing</b></div></div>
-      <div class="bpick"><div class="bprow"><b>Tool A, an ad network for AI chat apps</b><span class="tgrade">Strong fit</span></div>
-        <span>Pays you per action on free users, and works with the analytics you already use.</span>
-        <span class="bpcatch"><b>One catch.</b> It needs a few weeks of traffic before the numbers mean much.</span></div>
+      <div class="tchead"><div><small>Example problem</small><b id="xPain">Our free tier costs money and earns nothing</b></div></div>
+      <div class="bpick"><div class="bprow"><b id="xTool">Tool A, ads for AI chat apps</b><span class="tgrade">Strong fit</span></div>
+        <span id="xWhy">Pays you per action on free users.</span>
+        <span class="bpcatch"><b>One catch.</b> <span id="xCatch">It needs a few weeks of traffic first.</span></span></div>
       <div class="tpath">
         <div class="thop"><span class="tav you">You</span><div><b>You</b></div></div>
         <div class="tedge"><span class="tst yours">Your contact</span><span class="tl">Worked together at Tripwise</span></div>
-        <div class="thop"><span class="tav c3">AR</span><div><b>Ana Ruiz</b><small>Works at a company that uses Tool A · the one to ask</small></div></div>
-        <div class="tedge"><span class="tst conf">Uses it</span><span class="tl">Named on Tool A's customer page</span><small>Public source</small></div>
-        <div class="thop goal"><span class="tav c4">DO</span><div><b>Dana Ortiz</b><small>Runs growth there and set Tool A up</small></div></div>
+        <div class="thop"><span class="tav c3">AR</span><div><b>Ana Ruiz</b><small>Her company uses Tool A</small></div></div>
+        <div class="tedge"><span class="tst conf">Uses it</span><span class="tl">On Tool A's customer page</span></div>
+        <div class="thop goal"><span class="tav c4">DO</span><div><b>Dana Ortiz</b><small>Set it up there</small></div></div>
       </div>
-      <div class="tmsg"><small>Your ask to Ana</small>Hi Ana, quick one. I'm looking at Tool A, and I think your team uses it. Do you know who works with it there? I'd love 20 minutes with them about their experience.</div>
-      <div class="tmsg fwd"><small>Note Ana can forward</small>Hi Dana, I'm looking at Tool A to make our free tier pay. Could you give me 20 minutes to hear how it's really working for you? No sales call, just your honest experience.</div>
-      <div class="trange"><b>After the call:</b> would they buy it again?</div>
     </div>
   </div>
 
   <section id="buying" class="reveal">
     <div class="eyebrow">If you're buying</div>
-    <h2>Reviews tell you what a tool does. <em>A user tells you what it's like.</em></h2>
-    <p class="sub">Three steps, and the last one is a real conversation with someone who has no reason to sell to you.</p>
+    <h2>The website tells you what a tool is supposed to do. <em>A user tells you what really happens.</em></h2>
     <div class="buy3">
-      <div class="b3"><b>1. Say what hurts</b><span>List your pains, biggest first. AI suggests a few you might have missed. Add your size, region and the tools you already use.</span></div>
-      <div class="b3"><b>2. Get picks that fit</b><span>Three to five tools, each with a fit in words, why it suits you, and one honest catch. Ranked by fit only.</span></div>
-      <div class="b3"><b>3. Talk to a user</b><span>See who you know at a company that uses it, with the ask and the note to forward written for you. No one you know? A short ask to the vendor for a customer.</span></div>
+      <div class="b3"><b>1. Name the problem</b><span>Pick from suggestions or type your own.</span></div>
+      <div class="b3"><b>2. See what fits</b><span>A few tools, why each fits you, and one honest catch.</span></div>
+      <div class="b3"><b>3. Talk to a user</b><span>Someone you know can introduce you. We write the message for you.</span></div>
     </div>
-    <div class="ctas" style="margin-top:22px"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying →</a></div>
   </section>
 
-  <section id="doors" class="reveal">
+  <section id="selling" class="reveal">
     <div class="eyebrow">If you're selling</div>
-    <h2>Nobody answers a cold email from a stranger. <em>Everybody answers a friend.</em></h2>
-    <p class="wlead">Watch what happens when you stop knocking on the front door.</p>
+    <h2>It's easy to ignore a stranger. <em>It's harder to ignore a friend.</em></h2>
+    <p class="wlead">Find the people you already know who can introduce you to your buyer.</p>
     <div class="doorpath" id="doorpath">
-      <div class="dnode you"><span class="dav">You</span><b>You</b><small>Selling ads in AI chat apps</small></div>
+      <div class="dnode you"><span class="dav">You</span><b>You</b><small>Selling to Nestwell</small></div>
       <div class="dlink"></div>
-      <div class="dnode"><span class="dnum">Door 1</span><span class="dav c3">MC</span><b class="mys">Maya Chen</b><small>Someone you already know. Works at a brand sold on Nestwell.</small></div>
+      <div class="dnode"><span class="dnum">Door 1</span><span class="dav c3">MC</span><b class="mys">Maya Chen</b><small>Someone you know</small></div>
       <div class="dlink"></div>
-      <div class="dnode"><span class="dnum">Door 2</span><span class="dav c5">SL</span><b class="mys">Sam Lee</b><small>Someone you've never met. Head of Performance Marketing. Maya talks to him every month.</small></div>
+      <div class="dnode"><span class="dnum">Door 2</span><span class="dav c5">SL</span><b class="mys">Sam Lee</b><small>Maya's colleague</small></div>
       <div class="dlink"></div>
-      <div class="dnode goal"><span class="dnum">Door 3</span><span class="dav c1">DO</span><b class="mys">Dana Ortiz</b><small>The one who signs. CMO at Nestwell. Sam brings you in.</small></div>
+      <div class="dnode goal"><span class="dnum">Door 3</span><span class="dav c1">DO</span><b class="mys">Dana Ortiz</b><small>The buyer</small></div>
     </div>
-    <p class="sub" style="text-align:center;margin-top:14px;font-size:13px">Nestwell and everyone above are fictional. Your accounts get your real doors.</p>
-    <div class="ctas" style="margin-top:22px"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
+    <p class="sub" style="text-align:center;margin-top:14px;font-size:13px">Everyone above is fictional.</p>
+    <div class="ctas" style="margin-top:22px;justify-content:center"><a class="btn big" href="https://app.benjimargolese.com/#/waitlist?door=sell" data-platform="/#/waitlist?door=sell">I'm selling →</a></div>
   </section>
 
-  <section class="reveal">
-    <div class="eyebrow">Same account. Two Mondays.</div>
-    <h2>Spray and pray, <em>or walk right in.</em></h2>
-    <div class="vs2">
-      <div class="vcol cold"><div class="vtag">The cold way</div><ul><li>Buy a list. Guess the email.</li><li>Send 40 versions of "quick question".</li><li>Get ignored by the CMO's inbox filter.</li><li>Try again next quarter.</li></ul><div class="vres">Result: silence.</div></div>
-      <div class="vcol warm"><div class="vtag">The <span data-brand>ThreeDoor</span> way</div><ul><li>See who you already know near the account.</li><li>Send one short ask to a friend, written for you.</li><li>Arrive introduced, with the right angle.</li><li>Get your next move, every day.</li></ul><div class="vres">Result: a conversation.</div></div>
-    </div>
-  </section>
-
-  
-
-  <section id="vs">
-    <div class="privacy" style="background:var(--ink);border-color:var(--ink);grid-template-columns:1fr auto">
-      <div><b style="color:#fff;font-size:clamp(20px,2vw,28px);letter-spacing:-.5px">Big ABM platforms tell you who's hot. <span data-brand>ThreeDoor</span> gets you in and lands the account.</b><p style="color:#b8bfd3">No spray and pray. No cold walls. Just the door in.</p></div>
-      <a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="head"><div><div class="eyebrow">How it works</div><h2>Two steps. <em>Then the doors show up.</em></h2><p class="sub">No setup, no CRM connection, no sales call.</p></div><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
-    <div class="grid g2">
-      <div class="card"><span class="num">1</span><h3>Drop your target accounts</h3><p>Type a few names or drop in a CSV.</p></div>
-      <div class="card"><span class="num">2</span><h3>Find your doors</h3><p>On each account, one click opens a LinkedIn search of your 1st and 2nd degree network there. Paste back what you see, or a screenshot. The AI finds who you know and who can introduce you.</p></div>
-    </div>
-  </section>
-
-  <section style="padding-top:clamp(40px,5vw,72px)">
-    <div class="head" style="margin-bottom:20px"><div><div class="eyebrow">What you get for every account</div><h2>The door. The play. <em>The next move.</em></h2></div></div>
-
-    <div class="feat" id="door">
-      <div><h2 style="margin-top:0">The door</h2><p class="sub">Your best way in, ranked by how warm it is. Plus the exact ask to send the person who can open it.</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>People you know who work there, or used to</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Mutuals and friends of friends who can intro you</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>No warm path? How to find one, and free plays to run meanwhile</li></ul>
-        <a class="btn ai" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
-      <div class="panel"><div class="msg"><small>Warm path · strong</small><b>Maya Chen → Sam Lee</b><br>Maya is in your connections and works with Sam's team.</div>
-        <div class="msg"><small>Your ask</small>Hey Maya, quick one. I'm trying to get 15 minutes with Sam Lee on how parents now shop through AI apps. Would you be up for a short intro?</div></div>
-    </div>
-
-    <div class="feat" id="play">
-      <div class="panel"><div class="kv"><span>Industry</span><b>Consumer ecommerce</b><span>Size</span><b>About 600 employees</b><span>Products</span><div><span class="tag">Baby registry</span><span class="tag">Store</span><span class="tag">Health</span></div></div>
-        <div class="callout pain"><small>The angle</small>Parents ask AI tools what to buy, and the account's search and social ads don't reach them there.</div>
-        <div class="callout now"><small>Why now</small>New CMO in her first planning cycle and a new product line to grow.</div></div>
-      <div><h2 style="margin-top:0">The play</h2><p class="sub">Why this account, why now, and the angle that gets a reply. Researched live, with a source for every fact.</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>What they sell and what just changed</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>The pain you can solve and why now is the moment</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>A fit score, so you know where to spend your time</li></ul>
-        <a class="btn ai" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
-    </div>
-
-    <div class="feat" id="people">
-      <div><h2 style="margin-top:0">The people</h2><p class="sub">Who decides, who to talk to first and what each one cares about. Then what to say to each of them.</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Champion, economic buyer and influencers, in order</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Intro, LinkedIn note, emails, call script and voicemail per person</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Written for the person, not the persona. Copy, tweak, send.</li></ul>
-        <a class="btn ai" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
-      <div class="panel"><div class="chips"><span>Intro</span><span>Pitch</span><span class="on">LinkedIn</span><span>Emails</span><span>Call script</span><span>Voicemail</span></div>
-        <div class="msg"><small>LinkedIn note · Dana Ortiz</small>Hi Dana, congrats on the new role. I've been looking at how parents now ask AI tools what to buy for a new baby. Happy to share what we're seeing if useful.</div>
-        <div class="msg"><small>Avoid</small>Don't go to the CEO before the CMO engages. Skip jargon like "programmatic".</div></div>
-    </div>
-
-    <div class="feat" id="next">
-      <div class="panel"><div class="next"><b>1</b>Ask Maya Chen for an intro to Sam Lee · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">2</b>Comment on Dana Ortiz's new-role post · today</div><div class="next" style="background:#fff;border-color:var(--line);color:var(--ink2)"><b style="background:var(--line2)">3</b>Book 15 minutes with an ex-employee · this week</div></div>
-      <div><h2 style="margin-top:0">The next move. Every day.</h2><p class="sub">Every account rolls up into one Today list: what to do, who to contact and why. Tick it off. Run the account again when things move.</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Ranked next steps for today, this week and next</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Track every ask: forwarded, replied, meeting, deal</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Who to work, in what order</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Landmines to avoid on the way to the deal</li></ul>
-        <a class="btn ai" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
-    </div>
-  </section>
-
-  <section id="privacy">
-    <div class="privacy">
-      <div class="shield"><svg class="ico" style="width:24px;height:24px" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-      <div><b>Your accounts and your network stay yours.</b><p>Every workspace is private and separate. We don't sell or share your data. <a href="https://app.benjimargolese.com/privacy" data-platform="/privacy" style="text-decoration:underline">Read the privacy policy</a>.</p></div>
-      <a class="btn dark big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a>
-    </div>
-  </section>
-
-  <section id="why">
-    <div class="eyebrow">Why three doors</div>
-    <div class="story">
-      <div class="beat"><span class="yr">1967</span><h3>Six handshakes.</h3><p>A Harvard experiment showed any two strangers are linked by about six people.</p></div>
-      <div class="beat"><span class="yr">2016</span><h3>Three and a half.</h3><p>Facebook measured its network. Social media shrank the gap.</p></div>
-      <div class="beat now"><span class="yr">Today</span><h3>Three doors.</h3><p>The person who signs your deal is often only a few people from you. ThreeDoor helps you find which ones.</p></div>
-    </div>
-    <h2 class="closer">The world got smaller. <em>Your pipeline got bigger.</em></h2>
-  </section>
-
-  <section class="soon">
-    <div class="head"><div><div class="eyebrow">Where it's going</div><h2>Ask the network. Hop by hop.</h2><p class="sub">Today, <span data-brand>ThreeDoor</span> finds the doors in your own network. Next, the network finds the ones you can't see. The more people join, the more doors open for everyone.</p></div></div>
-    <div class="grid g3">
-      <div class="card"><h3>Intro exchange <span class="pillsoon">Coming next</span></h3><p>Opt in, and someone on the platform who knows your buyer can pass your intro along. They stay anonymous until they say yes.</p></div>
-      <div class="card"><h3>Every ask grows it <span class="pillsoon">Coming next</span></h3><p>The friend you ask can add their own doors. Each intro makes the network bigger and every user's path shorter.</p></div>
-      <div class="card"><h3>Email and calendar <span class="pillsoon">Coming next</span></h3><p>Find the relationships LinkedIn misses: who you actually email and meet.</p></div>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="eyebrow">Questions people ask</div>
-    <h2>Fair questions.</h2>
+  <section id="faq" class="reveal">
+    <div class="eyebrow">Questions</div>
     <div class="faq">
-      <details><summary>Can I try it now?</summary><p>ThreeDoor is in private beta with a small group. Request an invite and Benji will be in touch. Beta testers' AI runs are on us. Until then, the full example shows exactly what you get.</p></details>
-      <details><summary>Is my data private?</summary><p>Your workspace is yours alone. Nobody else on the platform can see your accounts or your network, and we don't sell or share it.</p></details>
-      <details><summary>Does it break LinkedIn's rules?</summary><p>No. Nothing is read from LinkedIn automatically. You open your own search, and you choose what to paste back.</p></details>
-      <details><summary>What do I need?</summary><p>A list of target accounts and a LinkedIn account. Five minutes to set up.</p></details>
+      <details><summary>Can I try it now?</summary><p>It's in private beta with a small group. Request an invite and Benji will be in touch.</p></details>
+      <details><summary>Do vendors pay to be listed?</summary><p>No. Tools are ranked by how well they fit you.</p></details>
+      <details><summary>Is my data private?</summary><p>Your workspace is yours. Other users can't see your accounts or your contacts, and we don't sell your data.</p></details>
     </div>
   </section>
 
   <div class="final">
-    <div class="eyebrow" style="color:#b9b2ff">Private beta</div>
-    <h2>Your next account is three doors away. <em>Go find them.</em></h2>
-    <p>Add your accounts and find your doors on LinkedIn. Get the door, the play and the next move for each one. Invite-only for now.</p>
-    <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a><a class="btn big" href="https://app.benjimargolese.com/#/demo" data-platform="/#/demo">See an example first</a></div>
+    <h2>Got a problem to solve? <em>Let's find who already solved it.</em></h2>
+    <div class="ctas"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying →</a><a class="btn big" href="https://app.benjimargolese.com/#/waitlist?door=sell" data-platform="/#/waitlist?door=sell">I'm selling</a></div>
   </div>
 
-  <div class="endcta"><a class="btn ai big" href="https://app.benjimargolese.com/#/waitlist" data-platform="/#/waitlist">Request an invite →</a></div>
   <footer><div><span data-brand>ThreeDoor</span> · Private beta by Benji Margolese</div><div style="display:flex;gap:18px"><a href="https://app.benjimargolese.com/privacy" data-platform="/privacy">Privacy</a><a href="https://app.benjimargolese.com/" data-platform="/">Open the platform →</a></div></footer>
 </main>
 
-<div class="sticky" id="sticky"><span>Say what hurts. Talk to someone who already fixed it.</span><a class="btn ai" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying →</a></div>
+<div class="sticky" id="sticky"><span>Got a problem to solve?</span><a class="btn ai" href="https://app.benjimargolese.com/#/waitlist?door=buy" data-platform="/#/waitlist?door=buy">I'm buying →</a></div>
 
 <script>
 /* Single place to change the platform address and the product name */
@@ -384,6 +292,27 @@ addEventListener("scroll", () => {
 }, { passive: true });
 const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.25 }) : null;
 document.querySelectorAll(".reveal, #doorpath").forEach((el) => (io ? io.observe(el) : el.classList.add("in")));
+/* Pick a problem, or open the page with ?pain=free-tier or ?pain=cpa, and the top of the page speaks to it.
+   Add a problem here: a short id, the headline, the line under it and the example. */
+const PAINS = {
+  "free-tier": { head: "Free tier costing you money? <em>Talk to someone who already made it pay.</em>", lead: "Tell us the problem. We find the tools that fit, and a warm way to someone who already uses them.",
+    pain: "Our free tier costs money and earns nothing", tool: "Tool A, ads for AI chat apps", why: "Pays you per action on free users.", catch: "It needs a few weeks of traffic first." },
+  "cpa": { head: "Paying per click? <em>Talk to someone who already pays per result.</em>", lead: "Tell us the problem. We find the tools that fit, and a warm way to someone who already uses them.",
+    pain: "We pay for clicks that never turn into customers", tool: "Tool B, pay per action ads", why: "You pay when someone signs up, not when they click.", catch: "Fewer ad slots than the big networks." },
+};
+const DEFAULT = { head: document.getElementById("hHead").innerHTML, lead: document.getElementById("hLead").textContent,
+  pain: document.getElementById("xPain").textContent, tool: document.getElementById("xTool").textContent, why: document.getElementById("xWhy").textContent, catch: document.getElementById("xCatch").textContent };
+function showPain(id) {
+  const p = PAINS[id] || DEFAULT;
+  document.getElementById("hHead").innerHTML = p.head;
+  document.getElementById("hLead").textContent = p.lead;
+  for (const k of ["pain", "tool", "why", "catch"]) document.getElementById("x" + k[0].toUpperCase() + k.slice(1)).textContent = p[k];
+  document.querySelectorAll(".pp").forEach((b) => b.classList.toggle("on", b.dataset.pain === (PAINS[id] ? id : "")));
+  // Carry the problem into the sign-up link, so the app can start from it.
+  document.querySelectorAll('a[data-platform*="door=buy"]').forEach((a) => { a.href = PLATFORM_URL + "/#/waitlist?door=buy" + (PAINS[id] ? "&pain=" + id : ""); });
+}
+document.querySelectorAll(".pp").forEach((b) => (b.onclick = () => showPain(b.dataset.pain)));
+showPain(new URLSearchParams(location.search).get("pain") || (location.hash.match(/pain=([\w-]+)/) || [])[1] || "");
 </script>
 </body>
 </html>
